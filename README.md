@@ -76,5 +76,6 @@ cd /var/www/abdallah-helal-site && git pull
 
 nginx tells browsers to keep CSS/JS for 7 days and images for 30 days. When you
 change `css/*.css` or `js/main.js`, bump the `?v=` number on their `<link>` /
-`<script>` tags in `index.html`, `ar/index.html` and `links/index.html`, so
+`<script>` tags in `index.html`, `ar/index.html`, `projects/index.html`,
+`ar/projects/index.html` and `links/index.html`, so
 returning visitors get the new file right away.

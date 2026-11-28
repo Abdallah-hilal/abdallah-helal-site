@@ -121,8 +121,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap"></noscript>
-<link rel="stylesheet" href="css/tokens.css?v=20261128a">
-<link rel="stylesheet" href="css/styles.css?v=20261128a">
+<link rel="stylesheet" href="css/tokens.css?v=20261128c">
+<link rel="stylesheet" href="css/styles.css?v=20261128c">
 </head>
 <body>
 
@@ -141,7 +141,7 @@
     </a>
     <nav class="nav" id="nav">
       <a href="#about">About</a>
-      <a href="#work">Work</a>
+      <a href="/projects/">Projects</a>
       <a href="#content">Content</a>
       <a href="#contact">Contact</a>
       <a href="/ar/" class="lang-switch" lang="ar" hreflang="ar">عربي</a>
@@ -198,6 +198,89 @@
         <div class="k">Favikon creator score</div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ Work / case studies ═══════════════════════ -->
+<!-- These rows mirror /projects/ (top 3) and the other language. Change all of them together. -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div class="divider"><span>Selected work</span></div>
+      <h2 class="h2">Systems I've shipped, and what they changed</h2>
+      <p class="section__lead">Production n8n and AI systems for companies in Saudi Arabia and Egypt, measured by the hours and money they save.</p>
+    </div>
+    <ul class="work-proof reveal">
+      <li><b>150+</b> n8n workflows built for clients</li>
+      <li><b>Up to 40%</b> less operational time</li>
+      <li><b>3 projects in a row</b> for one Saudi client</li>
+    </ul>
+    <div class="case-list">
+    <article class="case-row reveal">
+      <header class="case-row__head">
+        <span class="eyebrow">Data operations · AI vision</span>
+        <h3>Structured data from 200,000+ images</h3>
+      </header>
+      <div class="case-row__grid">
+        <div class="case-row__col">
+          <p class="case-row__label"><i data-lucide="search"></i>Problem</p>
+          <p>Data locked inside more than 200,000 images had to be typed in by hand.</p>
+        </div>
+        <div class="case-row__col">
+          <p class="case-row__label"><i data-lucide="wrench"></i>What I built</p>
+          <p>An n8n pipeline runs each image through an AI vision model and saves the extracted fields as structured data.</p>
+          <div class="tag-row"><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">AI vision</span></div>
+        </div>
+        <div class="case-row__result">
+          <p class="case-row__label"><i data-lucide="trending-up"></i>Result</p>
+          <div class="metric"><span class="metric__n">16,000</span><span class="metric__u">hours</span><p class="metric__k">of manual data entry saved (estimate)</p></div>
+        </div>
+      </div>
+    </article>
+    <article class="case-row reveal">
+      <header class="case-row__head">
+        <span class="eyebrow">Real estate · Saudi Arabia</span>
+        <h3>Offer evaluation and a 24/7 chatbot</h3>
+      </header>
+      <div class="case-row__grid">
+        <div class="case-row__col">
+          <p class="case-row__label"><i data-lucide="search"></i>Problem</p>
+          <p>Every project and consultant offer was checked against the company's criteria by hand, and customer questions waited for someone to reply.</p>
+        </div>
+        <div class="case-row__col">
+          <p class="case-row__label"><i data-lucide="wrench"></i>What I built</p>
+          <p>n8n workflows score and rank each offer against preset criteria, a customer chatbot answers around the clock, and third-party APIs are connected so data lives in one place.</p>
+          <div class="tag-row"><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">AI chatbot</span><span class="tag">APIs</span></div>
+        </div>
+        <div class="case-row__result">
+          <p class="case-row__label"><i data-lucide="trending-up"></i>Result</p>
+          <div class="metric"><span class="metric__n">$3,000+</span><span class="metric__u">/ month</span><p class="metric__k">saved on offer evaluation, plus about $1,000 a month in support costs</p></div>
+        </div>
+      </div>
+    </article>
+    <article class="case-row reveal">
+      <header class="case-row__head">
+        <span class="eyebrow">HR · Recruiting</span>
+        <h3>AI resume screening</h3>
+      </header>
+      <div class="case-row__grid">
+        <div class="case-row__col">
+          <p class="case-row__label"><i data-lucide="search"></i>Problem</p>
+          <p>HR read every CV by hand to find the ones that fit the job.</p>
+        </div>
+        <div class="case-row__col">
+          <p class="case-row__label"><i data-lucide="wrench"></i>What I built</p>
+          <p>A Python and n8n pipeline with an LLM parses each CV, filters it against the job requirements and ranks the candidates.</p>
+          <div class="tag-row"><span class="tag"><img src="/assets/logos/python.svg" alt="">Python</span><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">LLM</span></div>
+        </div>
+        <div class="case-row__result">
+          <p class="case-row__label"><i data-lucide="trending-up"></i>Result</p>
+          <div class="metric"><span class="metric__n">70%</span><p class="metric__k">less time spent on manual CV review</p></div>
+        </div>
+      </div>
+    </article>
+    </div>
+    <div class="work-more reveal"><a href="/projects/" class="btn btn--ghost">See all 12 projects <i data-lucide="arrow-right"></i></a></div>
   </div>
 </section>
 
@@ -292,26 +375,9 @@
   <div class="wrap">
     <div class="section__head reveal">
       <div class="divider"><span>Recognition</span></div>
-      <h2 class="h2">Numbers, not adjectives.</h2>
+      <h2 class="h2">Rankings, training and talks</h2>
     </div>
 
-    <div class="rank-row reveal">
-      <div class="card rank-card">
-        <div class="rank-card__top"><i data-lucide="trophy"></i><span>Favikon</span></div>
-        <div class="rank-card__n">#39</div>
-        <div class="rank-card__k">Top 200 AI creators worldwide, LinkedIn · AI workflow automation</div>
-      </div>
-      <div class="card rank-card">
-        <div class="rank-card__top"><i data-lucide="map-pin"></i><span>Egypt</span></div>
-        <div class="rank-card__n">#2</div>
-        <div class="rank-card__k">AI workflow automation in Egypt</div>
-      </div>
-      <div class="card rank-card">
-        <div class="rank-card__top"><i data-lucide="gauge"></i><span>Score</span></div>
-        <div class="rank-card__n">80.7</div>
-        <div class="rank-card__k">Favikon creator score</div>
-      </div>
-    </div>
 
     <div class="recog-list reveal">
       <div class="card recog-chip">
@@ -330,118 +396,6 @@
   </div>
 </section>
 
-<!-- ═══════════════════════ Work / case studies ═══════════════════════ -->
-<section class="section" id="work">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <div class="divider"><span>Selected work</span></div>
-      <h2 class="h2">Systems I've shipped, and what they changed</h2>
-      <p class="section__lead">Production n8n and AI systems for companies in Saudi Arabia and Egypt, measured by the hours and money they save.</p>
-    </div>
-    <ul class="work-proof reveal">
-      <li><b>150+</b> n8n workflows built for clients</li>
-      <li><b>Up to 40%</b> less operational time</li>
-      <li><b>3 projects in a row</b> for one Saudi client</li>
-    </ul>
-
-    <article class="work-feature reveal">
-      <div class="work-feature__metrics">
-        <div class="metric metric--xl">
-          <span class="metric__n">16,000</span><span class="metric__u">hours</span>
-          <p class="metric__k">of manual data entry saved (estimate)</p>
-        </div>
-        <div class="metric metric--inline">
-          <span class="metric__n">200K+</span>
-          <p class="metric__k">images processed</p>
-        </div>
-      </div>
-      <div class="work-feature__body">
-        <span class="eyebrow">Data extraction · AI vision</span>
-        <h3>Structured data from 200,000+ images</h3>
-        <p>An n8n pipeline runs each image through an AI vision model and saves the extracted fields as structured data, work that a team would otherwise type in by hand.</p>
-        <div class="tag-row">
-          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
-          <span class="tag">AI vision</span>
-          <span class="tag">Data pipeline</span>
-        </div>
-      </div>
-    </article>
-
-    <div class="work-grid reveal">
-      <article class="card work-card">
-        <div class="metric">
-          <span class="metric__n">$3,000+</span><span class="metric__u">/ month</span>
-          <p class="metric__k">saved by automating offer evaluation</p>
-        </div>
-        <span class="eyebrow">Real estate · Saudi Arabia</span>
-        <h3>Offer evaluation and a 24/7 chatbot</h3>
-        <p>n8n workflows check every project and consultant offer against preset criteria and rank them. A customer chatbot answers around the clock and saves about $1,000 a month more in support costs.</p>
-        <div class="tag-row">
-          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
-          <span class="tag">AI chatbot</span>
-          <span class="tag">APIs</span>
-        </div>
-      </article>
-      <article class="card work-card">
-        <div class="metric">
-          <span class="metric__n">10+</span><span class="metric__u">hours / week</span>
-          <p class="metric__k">given back to the finance team</p>
-        </div>
-        <span class="eyebrow">Finance · ERP</span>
-        <h3>Invoice-to-ERP automation</h3>
-        <p>Incoming invoices are validated automatically, then the matching ERP records are updated through the API. Nobody re-types invoice data.</p>
-        <div class="tag-row">
-          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
-          <span class="tag">ERP API</span>
-        </div>
-      </article>
-      <article class="card work-card">
-        <div class="metric">
-          <span class="metric__n">70%</span>
-          <p class="metric__k">less time on manual CV review</p>
-        </div>
-        <span class="eyebrow">HR · Recruiting</span>
-        <h3>AI resume screening</h3>
-        <p>Each CV is parsed, filtered against the job requirements and ranked, so HR starts from a shortlist instead of the whole pile.</p>
-        <div class="tag-row">
-          <span class="tag"><img src="assets/logos/python.svg" alt="">Python</span>
-          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
-          <span class="tag">LLM</span>
-        </div>
-      </article>
-      <article class="card work-card">
-        <div class="metric">
-          <span class="metric__n">3 → 1</span>
-          <p class="metric__k">WhatsApp, Instagram and Facebook in one inbox</p>
-        </div>
-        <span class="eyebrow">Healthcare · private clinic</span>
-        <h3>AI assistant for patient messages</h3>
-        <p>An n8n RAG agent answers patients on the app they already use and hands complex cases to clinic staff in Chatwoot.</p>
-        <div class="tag-row">
-          <span class="tag"><img src="assets/logos/chatwoot.svg" alt="">Chatwoot</span>
-          <span class="tag"><img src="assets/logos/whatsapp.svg" alt="">WhatsApp API</span>
-          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
-        </div>
-      </article>
-      <article class="card work-card work-card--wide">
-        <div class="metric">
-          <span class="metric__n">0</span><span class="metric__u">server errors</span>
-          <p class="metric__k">in a load test of about 42,800 requests at 50 concurrent users</p>
-        </div>
-        <span class="eyebrow">My own product · live</span>
-        <h3>Helal Community Platform</h3>
-        <p>A learning platform I built and launched end to end: feed, private messages with voice notes, a classroom with quizzes and graded tasks, points and a leaderboard. FastAPI on Supabase Postgres with Row Level Security, 150 automated tests, and separate dev, staging and production environments.</p>
-        <a class="work-link" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">community.abdallahhelal.com <i data-lucide="arrow-up-right"></i></a>
-        <div class="tag-row">
-          <span class="tag">Next.js</span>
-          <span class="tag"><img src="assets/logos/python.svg" alt="">FastAPI</span>
-          <span class="tag"><img src="assets/logos/supabase.svg" alt="">Supabase</span>
-          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
 
 <!-- ═══════════════════════ About ═══════════════════════ -->
 <section class="section" id="about">
@@ -576,6 +530,6 @@
 </footer>
 
 <script src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.js"></script>
-<script src="js/main.js?v=20261128a"></script>
+<script src="js/main.js?v=20261128c"></script>
 </body>
 </html>

@@ -16,6 +16,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://abdallahhelal.com/"/>
   </url>
   <url>
+    <loc>https://abdallahhelal.com/projects/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdallahhelal.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdallahhelal.com/ar/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdallahhelal.com/projects/"/>
+  </url>
+  <url>
+    <loc>https://abdallahhelal.com/ar/projects/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abdallahhelal.com/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abdallahhelal.com/ar/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://abdallahhelal.com/projects/"/>
+  </url>
+  <url>
     <loc>https://abdallahhelal.com/links/</loc>
     <lastmod>2026-11-17</lastmod>
   </url>

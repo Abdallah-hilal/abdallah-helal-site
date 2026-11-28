@@ -16,6 +16,9 @@ Name spellings people use: Abdallah Helal, Abdullah Helal, Abdallah Hilal, عب�
 
 ## Selected work and results
 
+Full case studies: https://abdallahhelal.com/projects/
+
+
 - AI vision data extraction: turned 200,000+ images into structured data with an n8n and AI vision pipeline, saving an estimated 16,000 hours of manual data entry.
 - Real estate, Saudi Arabia: n8n workflows that check and rank project and consultant offers against preset criteria (saving $3,000+ a month), plus a 24/7 customer chatbot that saves about $1,000 a month in support costs.
 - Invoice-to-ERP automation: validates incoming invoices and updates ERP records through the API, saving a finance team 10+ hours a week.
@@ -34,6 +37,7 @@ Name spellings people use: Abdallah Helal, Abdullah Helal, Abdallah Hilal, عب�
 
 - Website (English): https://abdallahhelal.com
 - Website (Arabic / بالعربي): https://abdallahhelal.com/ar/
+- Projects and case studies (problem, build, result for 12 projects): https://abdallahhelal.com/projects/ (Arabic: https://abdallahhelal.com/ar/projects/)
 - YouTube (Arabic tutorials on n8n and AI agents): https://www.youtube.com/@AbdallahHelalAI
 - LinkedIn: https://www.linkedin.com/in/abdallah-hilal
 - TikTok: https://www.tiktok.com/@abdallah_helal_ai
