@@ -14,12 +14,15 @@ Name spellings people use: Abdallah Helal, Abdullah Helal, Abdallah Hilal, عب�
 - Education: B.Sc. Computer Science; Machine Learning Specialization (Stanford / Andrew Ng); ALX Data Science program (15 months); DataCamp Associate Data Scientist.
 - Speaking: talks and workshops on AI automation in the Arab world, including an official n8n event and a tech summit in Cairo.
 
-## Selected work
+## Selected work and results
 
-- Unified AI inbox for a private clinic: WhatsApp, Instagram and Facebook messages in one Chatwoot inbox with AI auto-replies (Evolution API, n8n).
-- RAG chatbot and tender-processing automation for a real-estate company in Saudi Arabia (LangChain, OpenAI, Supabase).
-- SC_Connect: a daily LinkedIn job pipeline with scraping, keyword-scoring classification and delivery over WhatsApp and Gmail (n8n, Python).
-- GymMate (in progress): an AI retention platform for gyms with a central inbox, churn detection and an insights dashboard.
+- AI vision data extraction: turned 200,000+ images into structured data with an n8n and AI vision pipeline, saving an estimated 16,000 hours of manual data entry.
+- Real estate, Saudi Arabia: n8n workflows that check and rank project and consultant offers against preset criteria (saving $3,000+ a month), plus a 24/7 customer chatbot that saves about $1,000 a month in support costs.
+- Invoice-to-ERP automation: validates incoming invoices and updates ERP records through the API, saving a finance team 10+ hours a week.
+- AI resume screening: parses, filters and ranks CVs against job requirements, cutting manual HR review time by 70%.
+- Private clinic: WhatsApp, Instagram and Facebook in one Chatwoot inbox, with an n8n RAG agent that answers patients and hands complex cases to staff.
+- Helal Community Platform (https://community.abdallahhelal.com): a learning platform he built and launched end to end with Next.js, FastAPI and Supabase; 150 automated tests and a load test of about 42,800 requests at 50 concurrent users with zero server errors.
+- Overall: 150+ n8n workflows built for clients in Saudi Arabia and Egypt, cutting up to 40% of operational time; one Saudi client hired him for three projects in a row.
 
 ## Hire or contact
 

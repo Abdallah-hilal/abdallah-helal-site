@@ -96,7 +96,7 @@
       "url": "https://abdallahhelal.com/",
       "name": "Abdallah Helal — AI Automation Engineer & n8n Expert",
       "inLanguage": "en",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-11-28",
       "isPartOf": { "@id": "https://abdallahhelal.com/#website" },
       "mainEntity": { "@id": "https://abdallahhelal.com/#person" }
     },
@@ -121,8 +121,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap"></noscript>
-<link rel="stylesheet" href="css/tokens.css?v=20261117c">
-<link rel="stylesheet" href="css/styles.css?v=20261117c">
+<link rel="stylesheet" href="css/tokens.css?v=20261128a">
+<link rel="stylesheet" href="css/styles.css?v=20261128a">
 </head>
 <body>
 
@@ -335,51 +335,108 @@
   <div class="wrap">
     <div class="section__head reveal">
       <div class="divider"><span>Selected work</span></div>
-      <h2 class="h2">Systems I've shipped for real businesses</h2>
+      <h2 class="h2">Systems I've shipped, and what they changed</h2>
+      <p class="section__lead">Production n8n and AI systems for companies in Saudi Arabia and Egypt, measured by the hours and money they save.</p>
     </div>
-    <div class="grid-2 reveal">
-      <article class="card card--lg case">
-        <span class="eyebrow">Healthcare</span>
-        <h3>Unified AI inbox for a private clinic</h3>
-        <p>WhatsApp, Instagram, and Facebook messages pulled into one Chatwoot inbox with AI auto-replies, built on Evolution API and n8n.</p>
-        <p class="result">Result: response time dropped from <b>~4 hours</b> to <b>under 1 minute</b>.</p>
+    <ul class="work-proof reveal">
+      <li><b>150+</b> n8n workflows built for clients</li>
+      <li><b>Up to 40%</b> less operational time</li>
+      <li><b>3 projects in a row</b> for one Saudi client</li>
+    </ul>
+
+    <article class="work-feature reveal">
+      <div class="work-feature__metrics">
+        <div class="metric metric--xl">
+          <span class="metric__n">16,000</span><span class="metric__u">hours</span>
+          <p class="metric__k">of manual data entry saved (estimate)</p>
+        </div>
+        <div class="metric metric--inline">
+          <span class="metric__n">200K+</span>
+          <p class="metric__k">images processed</p>
+        </div>
+      </div>
+      <div class="work-feature__body">
+        <span class="eyebrow">Data extraction · AI vision</span>
+        <h3>Structured data from 200,000+ images</h3>
+        <p>An n8n pipeline runs each image through an AI vision model and saves the extracted fields as structured data, work that a team would otherwise type in by hand.</p>
+        <div class="tag-row">
+          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
+          <span class="tag">AI vision</span>
+          <span class="tag">Data pipeline</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="work-grid reveal">
+      <article class="card work-card">
+        <div class="metric">
+          <span class="metric__n">$3,000+</span><span class="metric__u">/ month</span>
+          <p class="metric__k">saved by automating offer evaluation</p>
+        </div>
+        <span class="eyebrow">Real estate · Saudi Arabia</span>
+        <h3>Offer evaluation and a 24/7 chatbot</h3>
+        <p>n8n workflows check every project and consultant offer against preset criteria and rank them. A customer chatbot answers around the clock and saves about $1,000 a month more in support costs.</p>
+        <div class="tag-row">
+          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
+          <span class="tag">AI chatbot</span>
+          <span class="tag">APIs</span>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="metric">
+          <span class="metric__n">10+</span><span class="metric__u">hours / week</span>
+          <p class="metric__k">given back to the finance team</p>
+        </div>
+        <span class="eyebrow">Finance · ERP</span>
+        <h3>Invoice-to-ERP automation</h3>
+        <p>Incoming invoices are validated automatically, then the matching ERP records are updated through the API. Nobody re-types invoice data.</p>
+        <div class="tag-row">
+          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
+          <span class="tag">ERP API</span>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="metric">
+          <span class="metric__n">70%</span>
+          <p class="metric__k">less time on manual CV review</p>
+        </div>
+        <span class="eyebrow">HR · Recruiting</span>
+        <h3>AI resume screening</h3>
+        <p>Each CV is parsed, filtered against the job requirements and ranked, so HR starts from a shortlist instead of the whole pile.</p>
+        <div class="tag-row">
+          <span class="tag"><img src="assets/logos/python.svg" alt="">Python</span>
+          <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
+          <span class="tag">LLM</span>
+        </div>
+      </article>
+      <article class="card work-card">
+        <div class="metric">
+          <span class="metric__n">3 → 1</span>
+          <p class="metric__k">WhatsApp, Instagram and Facebook in one inbox</p>
+        </div>
+        <span class="eyebrow">Healthcare · private clinic</span>
+        <h3>AI assistant for patient messages</h3>
+        <p>An n8n RAG agent answers patients on the app they already use and hands complex cases to clinic staff in Chatwoot.</p>
         <div class="tag-row">
           <span class="tag"><img src="assets/logos/chatwoot.svg" alt="">Chatwoot</span>
           <span class="tag"><img src="assets/logos/whatsapp.svg" alt="">WhatsApp API</span>
           <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
         </div>
       </article>
-      <article class="card card--lg case">
-        <span class="eyebrow">Real estate · KSA</span>
-        <h3>RAG chatbot and tender automation</h3>
-        <p>A retrieval-augmented chatbot answering from company knowledge, plus an automated pipeline that processes tenders end to end.</p>
-        <p class="result">Result: about <b>6 hours</b> saved per tender.</p>
-        <div class="tag-row">
-          <span class="tag"><img src="assets/logos/langchain.svg" alt="">LangChain</span>
-          <span class="tag"><img src="assets/logos/openai.svg" alt="">OpenAI</span>
-          <span class="tag"><img src="assets/logos/supabase.svg" alt="">Supabase</span>
+      <article class="card work-card work-card--wide">
+        <div class="metric">
+          <span class="metric__n">0</span><span class="metric__u">server errors</span>
+          <p class="metric__k">in a load test of about 42,800 requests at 50 concurrent users</p>
         </div>
-      </article>
-      <article class="card card--lg case">
-        <span class="eyebrow">Lead intelligence</span>
-        <h3>SC_Connect, a LinkedIn job pipeline</h3>
-        <p>Scraping, a tiered keyword-scoring classifier across departments, subscriber matching, and delivery over WhatsApp and Gmail.</p>
-        <p class="result">Delivers matched roles automatically, <b>every day</b>.</p>
+        <span class="eyebrow">My own product · live</span>
+        <h3>Helal Community Platform</h3>
+        <p>A learning platform I built and launched end to end: feed, private messages with voice notes, a classroom with quizzes and graded tasks, points and a leaderboard. FastAPI on Supabase Postgres with Row Level Security, 150 automated tests, and separate dev, staging and production environments.</p>
+        <a class="work-link" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">community.abdallahhelal.com <i data-lucide="arrow-up-right"></i></a>
         <div class="tag-row">
+          <span class="tag">Next.js</span>
+          <span class="tag"><img src="assets/logos/python.svg" alt="">FastAPI</span>
+          <span class="tag"><img src="assets/logos/supabase.svg" alt="">Supabase</span>
           <span class="tag"><img src="assets/logos/n8n.svg" alt="">n8n</span>
-          <span class="tag"><img src="assets/logos/whatsapp.svg" alt="">WhatsApp API</span>
-          <span class="tag"><img src="assets/logos/python.svg" alt="">Python</span>
-        </div>
-      </article>
-      <article class="card card--lg case">
-        <span class="eyebrow">SaaS · in progress</span>
-        <h3>GymMate, a retention platform for gyms</h3>
-        <p>A four-layer AI product: centralized inbox, retention automation, churn detection, and an insights dashboard, white-labeled on GoHighLevel.</p>
-        <p class="result">Built from studying <b>how gyms lose members</b>.</p>
-        <div class="tag-row">
-          <span class="tag"><img src="assets/logos/python.svg" alt="">Python</span>
-          <span class="tag"><img src="assets/logos/supabase.svg" alt="">Supabase</span>
-          <span class="tag">GoHighLevel</span>
         </div>
       </article>
     </div>
@@ -519,6 +576,6 @@
 </footer>
 
 <script src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.js"></script>
-<script src="js/main.js?v=20261117c"></script>
+<script src="js/main.js?v=20261128a"></script>
 </body>
 </html>
