@@ -515,3 +515,18 @@ a.cat-row:hover{background:var(--paper)}
 .mq-item figcaption{position:absolute;inset-inline:0;bottom:12px;text-align:center;font-size:var(--text-sm);font-weight:500;color:var(--secondary-700)}
 [dir=rtl] .mq-item figcaption{direction:rtl}
 @media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto}.marquee__track{animation:none}}
+
+/* Footer social icons: real brand logos on white */
+.foot-soc{gap:var(--space-3)}
+.foot-soc a,.foot-soc a:hover{background:#fff;color:inherit}
+.foot-soc a{width:48px;height:48px;border:1px solid var(--border);border-radius:var(--radius-full);
+  transition:transform .2s var(--ease-out),box-shadow .2s var(--ease-out),border-color .15s ease-out}
+.foot-soc a img{width:24px;height:24px;display:block}
+.foot-soc a:hover{transform:translateY(-3px);border-color:var(--secondary-300);box-shadow:0 8px 18px rgba(28,22,19,.12)}
+.tag .ph{width:15px;height:15px;color:var(--primary)}
+
+/* Project and work card covers */
+.case-cover,.tool-cover{display:block;aspect-ratio:8/3;border-radius:16px;overflow:hidden;background:var(--primary-50)}
+.case-cover img,.tool-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease-out)}
+.tool-cover{margin-bottom:var(--space-2)}
+@media (hover:hover){.case-card:hover .case-cover img,.cell-link:hover .tool-cover img{transform:scale(1.03)}}

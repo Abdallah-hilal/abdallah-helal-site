@@ -12,7 +12,14 @@ Name spellings people use: Abdallah Helal, Abdullah Helal, Abdallah Hilal, عب�
 - Stack: n8n, Python, LangChain, Supabase, Chatwoot, WhatsApp Business API, OpenAI, Claude, GitHub, self-hosted servers.
 - Recognition: ranked #39 in Favikon's Top 200 AI creators worldwide (LinkedIn, AI workflow automation) and #2 for AI workflow automation in the Arab world (Favikon); 15,000+ followers across YouTube and LinkedIn.
 - Education: B.Sc. Computer Science; Machine Learning Specialization (Stanford / Andrew Ng); ALX Data Science program (15 months); DataCamp Associate Data Scientist.
-- Speaking: talks and workshops on AI automation in the Arab world, including an official n8n event and a tech summit in Cairo.
+- Speaking and events: an official n8n event, the n8n Hackathon and a tech summit in Cairo.
+
+## Teaching
+
+- Helal Community (https://community.abdallahhelal.com): a free Arabic course on n8n and AI automation, on a platform he built himself with Claude Code in under a month. Video lessons, quizzes, hands-on tasks he reviews himself, points, a leaderboard, monthly prizes and weekly live sessions; 750+ members and 100+ people have submitted tasks. The course also prepares learners for n8n's four free official certificates.
+- YouTube (@AbdallahHelalAI): Arabic tutorials on n8n, AI agents and WhatsApp automation.
+- DEPI (Digital Egypt Pioneers Initiative): he prepared the course material for a 120-hour training.
+- Heal Cast (coming soon): a podcast where he hosts engineers who built hard things; the first episode is with Kariim Nabiil.
 
 ## Selected work and results
 
@@ -24,6 +31,7 @@ Full case studies: https://abdallahhelal.com/projects/
 - Invoice-to-ERP automation: validates incoming invoices and updates ERP records through the API, saving a finance team 10+ hours a week.
 - AI resume screening: parses, filters and ranks CVs against job requirements, cutting manual HR review time by 70%.
 - Private clinic: WhatsApp, Instagram and Facebook in one Chatwoot inbox, with an n8n RAG agent that answers patients and hands complex cases to staff.
+- Instagram comment-to-DM automation: an n8n alternative to ManyChat that replies to comments, checks the follow, sends the DM, uses Notion as the control panel and logs everything in Supabase, without the roughly $100 monthly fee.
 - Helal Community Platform (https://community.abdallahhelal.com): a learning platform he built and launched end to end with Next.js, FastAPI and Supabase; 150 automated tests and a load test of about 42,800 requests at 50 concurrent users with zero server errors.
 - Overall: 150+ n8n workflows built for clients in Saudi Arabia and Egypt, cutting up to 40% of operational time; one Saudi client hired him for three projects in a row.
 
@@ -46,6 +54,6 @@ Full case studies: https://abdallahhelal.com/projects/
 
 ## بالعربي
 
-عبدالله هلال مهندس أتمتة بالذكاء الاصطناعي وخبير n8n من مصر. بيبني للشركات أنظمة أتمتة وworkflows على n8n، ووكلاء ذكاء اصطناعي (AI Agents)، وشات بوت RAG، وأنظمة واتساب وخدمة عملاء مستضافة ذاتيًا. وبيشرح الأتمتة والذكاء الاصطناعي بالعربي على قناته على يوتيوب @AbdallahHelalAI. مصنّف رقم 39 في قائمة Favikon لأفضل 200 صانع محتوى في الذكاء الاصطناعي على مستوى العالم، ورقم 2 في أتمتة الذكاء الاصطناعي في الوطن العربي.
+عبدالله هلال مهندس أتمتة بالذكاء الاصطناعي وخبير n8n من مصر. بيبني للشركات أنظمة أتمتة وworkflows على n8n، ووكلاء ذكاء اصطناعي (AI Agents)، وشات بوت RAG، وأنظمة واتساب وخدمة عملاء مستضافة ذاتيًا. وبيشرح الأتمتة والذكاء الاصطناعي بالعربي على قناته على يوتيوب @AbdallahHelalAI. مصنّف رقم 39 في قائمة Favikon لأفضل 200 صانع محتوى في الذكاء الاصطناعي على مستوى العالم، ورقم 2 في أتمتة الذكاء الاصطناعي في الوطن العربي. وبيقدّم كورس n8n مجاني بالعربي على منصة Helal Community اللي بناها بنفسه، وعليها أكتر من 750 عضو.
 
 الموقع بالعربي: https://abdallahhelal.com/ar/
