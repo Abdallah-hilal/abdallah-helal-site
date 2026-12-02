@@ -80,7 +80,7 @@
       ],
       "award": [
         "#39 in Favikon's Top 200 AI creators worldwide (LinkedIn, AI workflow automation)",
-        "#2 in AI workflow automation in Egypt (Favikon)"
+        "#2 in AI workflow automation in the Arab world (Favikon)"
       ],
       "sameAs": [
         "https://www.youtube.com/@AbdallahHelalAI",
@@ -96,7 +96,7 @@
       "url": "https://abdallahhelal.com/",
       "name": "Abdallah Helal — AI Automation Engineer & n8n Expert",
       "inLanguage": "en",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-02",
       "isPartOf": { "@id": "https://abdallahhelal.com/#website" },
       "mainEntity": { "@id": "https://abdallahhelal.com/#person" }
     },
@@ -112,252 +112,323 @@
   ]
 }
 </script>
-<link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/favicon-192.png">
-<link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
-<meta name="theme-color" content="#FF6F3C">
+<link rel="icon" href="/assets/favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/favicon-192.png">
+<link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+<meta name="theme-color" content="#155263">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap"></noscript>
-<link rel="stylesheet" href="css/tokens.css?v=20261128d">
-<link rel="stylesheet" href="css/styles.css?v=20261128d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap"></noscript>
+<link rel="stylesheet" href="/css/styles.css?v=20261202i">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-
-
-<!-- ═══════════════════════ TopBar (floats into a pill on scroll) ═══════════ -->
+<a class="sr" href="#main">Skip to content</a>
 <header class="topbar" id="topbar">
-  <div class="wrap topbar__inner">
-    <a href="#top" class="brand" aria-label="Abdallah Helal">
-      <img src="assets/img/logo-mark.png" alt="">
-      <span class="brand__name">Abdallah&nbsp;Helal<span class="accent">.</span></span>
-    </a>
-    <nav class="nav" id="nav">
+  <div class="topbar__inner">
+    <a class="brand" href="/"><img src="/assets/img/logo-mark.png" alt="" width="32" height="32"><b>Abdallah Helal<span class="dot">.</span></b></a>
+    <nav class="nav" aria-label="Main">
       <a href="/projects/">Projects</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="/ar/" class="lang-switch" lang="ar" hreflang="ar">عربي</a>
+      <a href="/#teaching">Teaching</a>
+      <a href="/#about">About</a>
+      <a href="/#contact">Contact</a>
     </nav>
-    <a href="#contact" class="btn btn--sm">Work with me</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    <span class="lang-seg" role="group" aria-label="Language" dir="ltr"><a href="/ar/" hreflang="ar" lang="ar">AR</a><span aria-current="true">EN</span></span>
+    <a class="btn btn-primary topbar__cta" href="/#contact">Work with me</a>
   </div>
 </header>
+<div class="topbar-spacer"></div>
+<nav class="thumb" aria-label="Menu">
+  <a class="thumb-item" href="/" aria-current="page"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#house"/></svg><span>Home</span></a>
+  <a class="thumb-item" href="/projects/"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#briefcase"/></svg><span>Projects</span></a>
+  <a class="thumb-item" href="/#teaching"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#graduation-cap"/></svg><span>Teaching</span></a>
+  <a class="thumb-item" href="/#contact"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#envelope-simple"/></svg><span>Contact</span></a>
+</nav>
 
-<main id="top">
+<main id="main">
 
-<!-- ═══════════════════════ Intro: who I am, in one sentence ═══════════════ -->
-<section class="hero intro">
-  <div class="wrap hero__grid">
-    <div>
-      <p class="intro__name anim anim-1">Abdallah Helal · <span lang="ar" dir="rtl">عبدالله هلال</span></p>
-      <h1 class="intro__message anim anim-1">I build the AI automations that companies run on, and I teach Arabic&#8209;speaking developers to build them.</h1>
-      <p class="hero__sub anim anim-2">Most of my work is n8n, AI agents and RAG, wired into WhatsApp, CRMs and ERPs for companies in Saudi Arabia and Egypt. I've built 150+ workflows for clients, and one set of them saves a single client more than $3,000 a month. The rest of my week goes to teaching: an AI automation course I made for ITI, free for every learner, and Arabic tutorials on YouTube.</p>
-      <div class="hero__cta anim anim-3">
-        <a href="#contact" class="btn btn--accent">Work with me</a>
-        <a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" class="text-link">Learn with me on YouTube <i data-lucide="arrow-up-right"></i></a>
-      </div>
-    </div>
-    <div class="hero__photo anim-photo">
-      <div class="photo-frame">
-        <img src="assets/img/hero-portrait.jpg" alt="Abdallah Helal, AI automation engineer" width="900" height="900" fetchpriority="high">
-      </div>
-    </div>
-  </div>
+<section class="hero">
   <div class="wrap">
-    <ul class="proof-line anim anim-3">
-      <li><b>#39</b> in Favikon's Top 200 AI creators worldwide</li>
-      <li><b>#2</b> for AI workflow automation in Egypt</li>
-      <li><b>15,000+</b> followers on YouTube and LinkedIn</li>
-    </ul>
+    <div class="bento">
+      <div class="cell lg paper hero-main" style="--d:7">
+        <span class="tex-glow"></span><span class="tex-grid"></span>
+        <p class="eyebrow">AI automation engineer</p>
+        <h1 class="t-display"><span class="mark">Smart</span> automation companies run on</h1>
+        <p class="lead">I build AI systems that take repetitive work off your team, and teach you to build them yourself.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#contact">Work with me <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+          <a class="go" href="/projects/">See my projects <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+        </div>
+      </div>
+      <figure class="portrait" style="--d:5">
+        <img src="/assets/img/hero-portrait.jpg" alt="Abdallah Helal, AI automation engineer" width="900" height="900" fetchpriority="high">
+        <figcaption><b>Abdallah Helal</b><span>AI automation engineer</span></figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
-<!-- ═══════════════════════ Work ═══════════════════════ -->
-<!-- These rows mirror /projects/ (top 3) and the other language. Change all of them together. -->
-<section class="section" id="work">
+<section class="section flush-top">
   <div class="wrap">
-    <div class="section__head reveal">
-      <h2 class="h2">Selected work</h2>
-      <p class="section__lead">Three of the systems I've built, each with the problem, what I built and what changed.</p>
+    <div class="sec-head"><div class="txt"><h2 class="t-h2">Pick what fits you</h2></div></div>
+    <div class="bento rail paths-rail">
+      <a class="cell tint path-eq cell-link" href="#contact" style="--d:4">
+        <span class="path-icons"><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#flow-arrow"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#robot"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#chat-circle-dots"/></svg></span></span>
+        <h3>I run a business</h3>
+        <p>Automate repetitive work, add AI agents, and answer customers with a chatbot.</p>
+        <span class="go end">Start a project <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></span>
+      </a>
+      <a class="cell paper path-eq cell-link" href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" style="--d:4">
+        <span class="logos path-logos"><img src="/assets/logos/n8n.svg" alt=""><img src="/assets/logos/youtube.svg" alt=""><img src="/assets/logos/claude.svg" alt=""></span>
+        <h3>I want to learn automation</h3>
+        <p>Free Arabic lessons on n8n and AI agents.</p>
+        <span class="go ext end">Start on YouTube <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span>
+      </a>
+      <a class="cell paper path-eq cell-link" href="mailto:abdallah@abdallahhelal.com?subject=Training" style="--d:4">
+        <span class="path-icons"><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#chalkboard-teacher"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#certificate"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#microphone-stage"/></svg></span></span>
+        <h3>I represent an organization</h3>
+        <p>Courses, workshops and team training in AI automation.</p>
+        <span class="go end">See training options <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></span>
+      </a>
     </div>
-    <div class="case-list">
-    <article class="case-row reveal">
-      <header class="case-row__head">
-        <span class="eyebrow">Data operations · AI vision</span>
+  </div>
+</section>
+
+<!-- Work: mirrors the top 3 on /projects/ and the Arabic page. Change them together. -->
+<section class="section paper" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="txt">
+        <p class="eyebrow">Selected work</p>
+        <h2 class="t-h1">Systems that save time and money</h2>
+        <p>Three of 13 projects, each with a measured result.</p>
+      </div>
+      <a class="go" href="/projects/">All projects <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+    </div>
+    <div class="bento rail">
+      <a class="cell cell-link tool-eq" href="/projects/" style="--d:4">
+        <span class="tool-ico"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#magnifying-glass"/></svg></span>
+        <span class="tool-name">Data operations · AI vision</span>
         <h3>Structured data from 200,000+ images</h3>
-      </header>
-      <div class="case-row__grid">
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="search"></i>Problem</p>
-          <p>Data locked inside more than 200,000 images had to be typed in by hand.</p>
-        </div>
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="wrench"></i>What I built</p>
-          <p>An n8n pipeline runs each image through an AI vision model and saves the extracted fields as structured data.</p>
-          <div class="tag-row"><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">AI vision</span></div>
-        </div>
-        <div class="case-row__result">
-          <p class="case-row__label"><i data-lucide="trending-up"></i>Result</p>
-          <div class="metric"><span class="metric__n">16,000</span><span class="metric__u">hours</span><p class="metric__k">of manual data entry saved (estimate)</p></div>
-        </div>
-      </div>
-    </article>
-    <article class="case-row reveal">
-      <header class="case-row__head">
-        <span class="eyebrow">Real estate · Saudi Arabia</span>
-        <h3>Offer evaluation and a 24/7 chatbot</h3>
-      </header>
-      <div class="case-row__grid">
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="search"></i>Problem</p>
-          <p>Every project and consultant offer was checked against the company's criteria by hand, and customer questions waited for someone to reply.</p>
-        </div>
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="wrench"></i>What I built</p>
-          <p>n8n workflows score and rank each offer against preset criteria, a customer chatbot answers around the clock, and third-party APIs are connected so data lives in one place.</p>
-          <div class="tag-row"><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">AI chatbot</span><span class="tag">APIs</span></div>
-        </div>
-        <div class="case-row__result">
-          <p class="case-row__label"><i data-lucide="trending-up"></i>Result</p>
-          <div class="metric"><span class="metric__n">$3,000+</span><span class="metric__u">/ month</span><p class="metric__k">saved on offer evaluation, plus about $1,000 a month in support costs</p></div>
-        </div>
-      </div>
-    </article>
-    <article class="case-row reveal">
-      <header class="case-row__head">
-        <span class="eyebrow">HR · Recruiting</span>
-        <h3>AI resume screening</h3>
-      </header>
-      <div class="case-row__grid">
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="search"></i>Problem</p>
-          <p>HR read every CV by hand to find the ones that fit the job.</p>
-        </div>
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="wrench"></i>What I built</p>
-          <p>A Python and n8n pipeline with an LLM parses each CV, filters it against the job requirements and ranks the candidates.</p>
-          <div class="tag-row"><span class="tag"><img src="/assets/logos/python.svg" alt="">Python</span><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">LLM</span></div>
-        </div>
-        <div class="case-row__result">
-          <p class="case-row__label"><i data-lucide="trending-up"></i>Result</p>
-          <div class="metric"><span class="metric__n">70%</span><p class="metric__k">less time spent on manual CV review</p></div>
-        </div>
-      </div>
-    </article>
+        <span class="tool-foot"><span class="tool-price">Result · <b>16,000 hours</b> of data entry saved (est.)</span><span class="go">Details <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></span></span>
+      </a>
+      <a class="cell cell-link tool-eq" href="/projects/" style="--d:4">
+        <span class="tool-ico"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#chat-circle-dots"/></svg></span>
+        <span class="tool-name">Real estate · Saudi Arabia</span>
+        <h3>Automatic offer scoring and a 24/7 chatbot</h3>
+        <span class="tool-foot"><span class="tool-price">Result · <b>$3,000+</b> saved every month</span><span class="go">Details <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></span></span>
+      </a>
+      <a class="cell cell-link tool-eq" href="/projects/" style="--d:4">
+        <span class="tool-ico"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#users-three"/></svg></span>
+        <span class="tool-name">HR · Recruiting</span>
+        <h3>AI resume screening and candidate ranking</h3>
+        <span class="tool-foot"><span class="tool-price">Result · <b>70%</b> less review time</span><span class="go">Details <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></span></span>
+      </a>
     </div>
-    <p class="work-more reveal"><a href="/projects/" class="text-link">See all 12 projects <i data-lucide="arrow-right"></i></a></p>
   </div>
 </section>
 
-<!-- ═══════════════════════ Teaching ═══════════════════════ -->
-<section class="section section--alt" id="teaching">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <h2 class="h2">Teaching</h2>
-      <p class="section__lead">I teach what I build, in Arabic, so more people in the region can build it too.</p>
+<section class="section">
+  <div class="wrap ref">
+    <div class="lead-col">
+      <p class="eyebrow">In numbers</p>
+      <p class="stat-big">150+</p>
+      <h2 class="t-h2"><span class="sr">150+ </span>n8n workflows built for companies in <span class="mark">Saudi Arabia and Egypt</span></h2>
+      <p class="soft measure">Connected to WhatsApp, CRMs and ERPs, built to handle errors and ask for your approval before risky steps.</p>
+      <a class="go" href="/projects/">See the projects <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
     </div>
-    <ul class="teach-list reveal">
-      <li class="teach-item">
-        <h3>An AI automation course for ITI</h3>
-        <p>Egypt's government tech training institute, the Information Technology Institute, offers it to learners for free.</p>
-      </li>
-      <li class="teach-item">
-        <h3>A 120-session AI training program</h3>
-        <p>Delivered for a government entity.</p>
-      </li>
-      <li class="teach-item">
-        <h3><a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener">YouTube · @AbdallahHelalAI <i data-lucide="arrow-up-right"></i></a></h3>
-        <p>Arabic tutorials on n8n, AI agents and WhatsApp automation.</p>
-      </li>
-      <li class="teach-item">
-        <h3><a href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">Helal Community <i data-lucide="arrow-up-right"></i></a></h3>
-        <p>A free, gamified n8n course, and the community platform I built to run it.</p>
-      </li>
-      <li class="teach-item">
-        <h3>Talks and workshops</h3>
-        <p>Including an official n8n event and a tech summit in Cairo.</p>
-      </li>
+    <ul class="cat-list">
+      <li><a class="cat-row" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener"><b>Helal Community members</b><span class="logos"><img src="/assets/logos/n8n.svg" alt=""><img src="/assets/logos/claude.svg" alt=""></span><span class="n">750+</span></a></li>
+      <li><div class="cat-row"><b>Followers on YouTube and LinkedIn</b><span class="logos"><img src="/assets/logos/youtube.svg" alt=""><img src="/assets/logos/linkedin.svg" alt=""></span><span class="n">15K+</span></div></li>
+      <li><div class="cat-row"><b>Training sessions for a government entity</b><span class="logos"></span><span class="n">120</span></div></li>
+      <li><a class="cat-row" href="/projects/"><b>Documented projects with results</b><span class="logos"><img src="/assets/logos/n8n.svg" alt=""><img src="/assets/logos/python.svg" alt=""><img src="/assets/logos/supabase.svg" alt=""></span><span class="n">13</span></a></li>
     </ul>
-    <div class="photo-row reveal">
-      <figure class="photo-frame"><img src="assets/img/community-group.jpg" alt="Abdallah with attendees at an official n8n event" loading="lazy" decoding="async"><figcaption class="photo-frame__cap">n8n official event</figcaption></figure>
-      <figure class="photo-frame photo-frame--r"><img src="assets/img/summit.jpg" alt="Abdallah at a tech summit in Cairo" loading="lazy" decoding="async"><figcaption class="photo-frame__cap">tech summit, Cairo</figcaption></figure>
-      <figure class="photo-frame"><img src="assets/img/favikon.jpg" alt="Abdallah's Favikon ranking card: #39 in the Top 200 AI creators" loading="lazy" decoding="async"><figcaption class="photo-frame__cap">top 200, worldwide</figcaption></figure>
-    </div>
   </div>
 </section>
 
-<!-- ═══════════════════════ About ═══════════════════════ -->
-<section class="section" id="about">
+<section class="section flush-top" id="recognition">
   <div class="wrap">
-    <div class="about__grid">
-      <div class="about__body reveal">
-        <h2 class="h2">About</h2>
-        <p>I'm an AI automation engineer from Egypt. I studied computer science at El Shorouk Academy.</p>
-        <p>Most of what I build sits between a language model and the systems a business already runs on: WhatsApp, a CRM, an ERP, a helpdesk. The part I care about most is what happens when something fails: retries, error handling, and a person who approves the risky steps before they run.</p>
-        <p>I work remotely with companies in Saudi Arabia and Egypt, and I teach the same work in Arabic on YouTube and in Helal Community.</p>
-        <p class="about__tools">Tools I reach for: n8n, Python, FastAPI, Next.js, Supabase, Chatwoot, the WhatsApp Business API, Claude and OpenAI.</p>
-        <ul class="creds">
-          <li class="cred"><i data-lucide="check"></i> B.Sc. Computer Science, El Shorouk Academy</li>
-          <li class="cred"><i data-lucide="check"></i> Machine Learning Specialization, Stanford and DeepLearning.AI</li>
-          <li class="cred"><i data-lucide="check"></i> ALX Data Science program</li>
-          <li class="cred"><i data-lucide="check"></i> DataCamp Associate Data Scientist</li>
+    <div class="bento">
+      <figure class="award" style="--d:5"><img src="/assets/img/favikon-card.webp" alt="Abdallah Helal's Favikon ranking card: #39 in the Top 200 AI workflow automation creators worldwide" width="1228" height="1536" loading="lazy" decoding="async"></figure>
+      <div class="cell lg paper award-body" style="--d:7">
+        <p class="eyebrow">Favikon · July 2026</p>
+        <h2 class="t-h2">One of the Top 200 <span class="mark">AI automation</span> creators worldwide</h2>
+        <p>Favikon's ranking of creators on LinkedIn.</p>
+        <ul class="cat-list">
+          <li><div class="cat-row two"><b>Worldwide, AI workflow automation on LinkedIn</b><span class="n">#39</span></div></li>
+          <li><div class="cat-row two"><b>AI workflow automation, Arab world</b><span class="n">#2</span></div></li>
+          <li><div class="cat-row two"><b>LinkedIn creators in Egypt</b><span class="n">#356</span></div></li>
+          <li><div class="cat-row two"><b>Favikon score</b><span class="n">80.7</span></div></li>
         </ul>
       </div>
-      <div class="about__photo reveal">
-        <figure class="photo-frame photo-frame--r">
-          <img src="assets/img/speaking.jpg" alt="Abdallah Helal speaking about AI automation at an event" width="1200" height="2132" loading="lazy" decoding="async">
-          <figcaption class="photo-frame__cap">on stage, talking automation</figcaption>
-        </figure>
-      </div>
+      <figure class="rank-shot" style="--d:12"><img src="/assets/img/favikon-rank.webp" alt="Favikon's Top 200 AI workflow automation influencers: Abdallah Helal at #2" width="2000" height="472" loading="lazy" decoding="async"><figcaption>From Favikon's Top 200 AI workflow automation influencers</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════ Contact ═══════════════════════ -->
-<section class="section section--alt" id="contact">
+<section class="section paper" id="teaching">
   <div class="wrap">
-    <div class="contact-block reveal">
-      <h2 class="h2">Work with me</h2>
-      <p class="section__lead">Email me what your team does by hand. If a workflow can do it, I'll tell you how I'd build it.</p>
-      <a class="contact-email" href="mailto:abdallah@abdallahhelal.com">abdallah@abdallahhelal.com</a>
-      <ul class="link-list">
-        <li><a href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener"><img src="assets/logos/upwork.svg" alt="">Upwork</a></li>
-        <li><a href="https://www.linkedin.com/in/abdallah-hilal" target="_blank" rel="noopener"><img src="assets/logos/linkedin.svg" alt="">LinkedIn</a></li>
-        <li><a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener"><img src="assets/logos/youtube.svg" alt="">YouTube</a></li>
-        <li><a href="https://www.tiktok.com/@abdallah_helal_ai" target="_blank" rel="noopener"><img src="assets/logos/tiktok.svg" alt="">TikTok</a></li>
-        <li><a href="https://t.me/HelalCommunity" target="_blank" rel="noopener"><img src="assets/logos/telegram.svg" alt="">Telegram</a></li>
-      </ul>
+    <div class="sec-head">
+      <div class="txt">
+        <p class="eyebrow">Teaching</p>
+        <h2 class="t-h1">I teach what I build, in Arabic</h2>
+      </div>
+      <a class="go ext" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">Visit the platform <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></a>
+    </div>
+    <div class="bento">
+      <div class="cell lg tint community-card" style="--d:5">
+        <span class="path-icons"><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#users-three"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#trophy"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#play-circle"/></svg></span></span>
+        <h3>Helal Community</h3>
+        <p>A free Arabic n8n course, on a platform I built with Claude Code in under a month.</p>
+        <ul class="checks">
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Videos and a quiz after every lesson</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Hands-on tasks I review myself</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Points, a leaderboard and monthly prizes</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>A weekly live session in the community</li>
+        </ul>
+        <div class="mini-stats">
+          <div><b>750+</b><span>members</span></div>
+          <div><b>100+</b><span>submitted tasks</span></div>
+          <div><b>4</b><span>free n8n certificates</span></div>
+        </div>
+        <a class="btn btn-primary btn-lg ext end" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">Join for free <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></a>
+      </div>
+      <figure class="illus" style="--d:7"><img src="/assets/img/community/platform.svg" alt="Illustration of the Helal Community platform: video lessons, a lesson list, points and a leaderboard" width="960" height="600" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="bento rail teach-rail">
+      <a class="cell cell-link post" href="https://community.abdallahhelal.com/course" target="_blank" rel="noopener" style="--d:4">
+        <span class="cover"><img src="/assets/img/community/course-cover.svg" alt="Illustration of the n8n course: a workflow from trigger to AI agent" width="800" height="450" loading="lazy" decoding="async"></span>
+        <span class="meta"><span class="badge">The course</span></span>
+        <h3>A free Arabic n8n course, from zero to your first AI agent</h3>
+        <span class="go ext end">Start the course <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span>
+      </a>
+      <a class="cell cell-link post" href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" style="--d:4">
+        <span class="cover gcover is-purple"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#youtube-logo"/></svg></span>
+        <span class="meta"><span class="badge">YouTube</span></span>
+        <h3>Arabic tutorials on n8n, AI agents and WhatsApp automation</h3>
+        <span class="go ext end">Watch the lessons <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span>
+      </a>
+      <a class="cell cell-link post" href="#contact" style="--d:4">
+        <span class="cover"><img src="/assets/img/summit.jpg" alt="Abdallah at a tech summit in Cairo" loading="lazy" decoding="async"></span>
+        <span class="meta"><span class="badge">Talks and courses</span></span>
+        <h3>An AI automation course for ITI, an official n8n event, and a tech summit in Cairo</h3>
+        <span class="go end">Book a talk <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></span>
+      </a>
+    </div>
+    <a class="cell cell-link tint podcast" href="https://www.linkedin.com/in/abdallah-hilal/" target="_blank" rel="noopener">
+      <span class="cover gcover is-purple"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#microphone-stage"/></svg></span>
+      <div class="podcast-txt">
+        <span class="meta"><span class="badge">Podcast · Coming soon</span></span>
+        <h3>Heal Cast</h3>
+        <p>I host engineers who built hard things and talk about how they got there. First episode: Eng. Kariim Nabiil, on reaching a strong career level after starting in a small village.</p>
+        <span class="go ext end">Send a question for the episode <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-right"/></svg></span>
+      </div>
+    </a>
+  </div>
+  <div class="marquee" role="region" aria-label="Photos from events"><div class="marquee__track">
+        <figure class="mq-item"><img src="/assets/img/community-group.jpg" alt="Abdallah with attendees at an official n8n event" loading="lazy" decoding="async"><figcaption>n8n official event</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/speaking.jpg" alt="Abdallah giving a talk on AI automation" loading="lazy" decoding="async"><figcaption>A talk on AI automation</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/summit.jpg" alt="Abdallah at a tech summit in Cairo" loading="lazy" decoding="async"><figcaption>Tech summit, Cairo</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/portrait-suit.jpg" alt="Portrait of Abdallah Helal" loading="lazy" decoding="async"><figcaption>Abdallah Helal</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/community-group.jpg" alt="Abdallah with attendees at an official n8n event" loading="lazy" decoding="async"><figcaption>n8n official event</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/speaking.jpg" alt="Abdallah giving a talk on AI automation" loading="lazy" decoding="async"><figcaption>A talk on AI automation</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/summit.jpg" alt="Abdallah at a tech summit in Cairo" loading="lazy" decoding="async"><figcaption>Tech summit, Cairo</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/portrait-suit.jpg" alt="Portrait of Abdallah Helal" loading="lazy" decoding="async"><figcaption>Abdallah Helal</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/community-group.jpg" alt="" loading="lazy" decoding="async"><figcaption>n8n official event</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/speaking.jpg" alt="" loading="lazy" decoding="async"><figcaption>A talk on AI automation</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/summit.jpg" alt="" loading="lazy" decoding="async"><figcaption>Tech summit, Cairo</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/portrait-suit.jpg" alt="" loading="lazy" decoding="async"><figcaption>Abdallah Helal</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/community-group.jpg" alt="" loading="lazy" decoding="async"><figcaption>n8n official event</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/speaking.jpg" alt="" loading="lazy" decoding="async"><figcaption>A talk on AI automation</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/summit.jpg" alt="" loading="lazy" decoding="async"><figcaption>Tech summit, Cairo</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/portrait-suit.jpg" alt="" loading="lazy" decoding="async"><figcaption>Abdallah Helal</figcaption></figure>
+      </div></div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="bento">
+      <div class="cell lg paper about-body" style="--d:7">
+        <p class="eyebrow">About</p>
+        <h2 class="t-h2">An automation engineer from Egypt</h2>
+        <p>I connect AI to the tools your company already uses, and build it to handle errors safely.</p>
+        <p class="sub">Tools I use</p>
+        <div class="tags">
+          <span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span>
+          <span class="tag"><img src="/assets/logos/python.svg" alt="">Python</span>
+          <span class="tag"><img src="/assets/logos/supabase.svg" alt="">Supabase</span>
+          <span class="tag"><img src="/assets/logos/chatwoot.svg" alt="">Chatwoot</span>
+          <span class="tag"><img src="/assets/logos/whatsapp.svg" alt="">WhatsApp API</span>
+          <span class="tag"><img src="/assets/logos/claude.svg" alt="">Claude</span>
+          <span class="tag"><img src="/assets/logos/openai.svg" alt="">OpenAI</span>
+        </div>
+        <p class="sub">Education</p>
+        <ul class="checks">
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>B.Sc. Computer Science, El Shorouk Academy</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Machine Learning, Stanford</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Data Science, ALX</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Associate Data Scientist, DataCamp</li>
+        </ul>
+      </div>
+      <figure class="portrait" style="--d:5">
+        <img src="/assets/img/speaking.jpg" alt="Abdallah Helal speaking about AI automation at an event" width="1200" height="2132" loading="lazy" decoding="async">
+        <figcaption><b>On stage</b><span>Talking automation</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section flush-top" id="contact">
+  <div class="wrap">
+    <div class="cta on-dark">
+      <span class="tex-glow"></span><span class="tex-grid"></span>
+      <div class="txt">
+        <h2 class="t-h1">Start your project now</h2>
+        <p>Send me the task that eats your team's time. I'll reply with a plan to automate it.</p>
+      </div>
+      <div class="acts">
+        <a class="btn btn-on-dark btn-lg" href="mailto:abdallah@abdallahhelal.com">Email me <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+        <a class="btn btn-ghost-dark btn-lg" href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener">Hire me on Upwork</a>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- ═══════════════════════ Footer ═══════════════════════ -->
-<footer class="footer">
-  <div class="wrap footer__inner">
-    <div>
-      <a href="#top" class="brand" aria-label="Abdallah Helal"><img src="assets/img/logo-white.png" alt="Abdallah Helal" style="height:40px"></a>
-      <p>AI automation engineer. I build n8n workflows, RAG chatbots, and self-hosted systems, and teach how it's done.</p>
-      <p><a href="/ar/" class="footer__lang" lang="ar" hreflang="ar">النسخة العربية</a></p>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-band">
+      <a class="brand" href="/"><img src="/assets/img/logo-mark.png" alt="" width="56" height="56"><b>Abdallah Helal</b></a>
+      <div class="foot-band-acts">
+        <a class="go" href="mailto:abdallah@abdallahhelal.com">Get in touch <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+        <a class="btn btn-primary" href="/#contact">Work with me</a>
+      </div>
     </div>
-    <div class="footer__social">
-      <a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" aria-label="YouTube"><img src="assets/logos/youtube.svg" alt="YouTube"></a>
-      <a href="https://www.linkedin.com/in/abdallah-hilal" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/logos/linkedin.svg" alt="LinkedIn"></a>
-      <a href="https://www.tiktok.com/@abdallah_helal_ai" target="_blank" rel="noopener" aria-label="TikTok"><img src="assets/logos/tiktok.svg" alt="TikTok"></a>
-      <a href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener" aria-label="Upwork"><img src="assets/logos/upwork.svg" alt="Upwork"></a>
+    <nav class="foot-lines" aria-label="Footer">
+      <ul>
+        <li><a href="/projects/">Projects</a></li>
+        <li><a href="/#teaching">Teaching</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">Helal Community</a></li>
+        <li><a href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener">Upwork</a></li>
+      </ul>
+    </nav>
+    <div class="social foot-soc" role="group" aria-label="Profiles">
+      <a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#youtube-logo"/></svg></a>
+      <a href="https://www.linkedin.com/in/abdallah-hilal" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#linkedin-logo"/></svg></a>
+      <a href="https://www.tiktok.com/@abdallah_helal_ai" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#tiktok-logo"/></svg></a>
+      <a href="https://t.me/HelalCommunity" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#telegram-logo"/></svg></a>
+      <a href="https://github.com/Abdallah-hilal" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#github-logo"/></svg></a>
     </div>
-  </div>
-  <div class="wrap" style="margin-top:var(--space-6)">
-    <small>© <span id="year">2026</span> Abdallah Helal</small>
+    <div class="foot-base">
+      <p>© <span id="year">2026</span> Abdallah Helal. All rights reserved.</p>
+      <ul><li><a href="/ar/" lang="ar" hreflang="ar">النسخة العربية</a></li></ul>
+    </div>
   </div>
 </footer>
-
-<script src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.js"></script>
-<script src="js/main.js?v=20261128d"></script>
+<script src="/js/main.js?v=20261202i"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@ Name spellings people use: Abdallah Helal, Abdullah Helal, Abdallah Hilal, عب�
 - Focus: making business automations that survive real traffic: webhooks, error handling, retries, and systems clients can run on their own.
 - Clients: clinics, real-estate firms and SaaS teams in MENA (Egypt, Saudi Arabia) and beyond, hired directly or through Upwork.
 - Stack: n8n, Python, LangChain, Supabase, Chatwoot, WhatsApp Business API, OpenAI, Claude, GitHub, self-hosted servers.
-- Recognition: ranked #39 in Favikon's Top 200 AI creators worldwide (LinkedIn, AI workflow automation) and #2 for AI workflow automation in Egypt (Favikon); 15,000+ followers across YouTube and LinkedIn.
+- Recognition: ranked #39 in Favikon's Top 200 AI creators worldwide (LinkedIn, AI workflow automation) and #2 for AI workflow automation in the Arab world (Favikon); 15,000+ followers across YouTube and LinkedIn.
 - Education: B.Sc. Computer Science; Machine Learning Specialization (Stanford / Andrew Ng); ALX Data Science program (15 months); DataCamp Associate Data Scientist.
 - Speaking: talks and workshops on AI automation in the Arab world, including an official n8n event and a tech summit in Cairo.
 
@@ -37,7 +37,7 @@ Full case studies: https://abdallahhelal.com/projects/
 
 - Website (English): https://abdallahhelal.com
 - Website (Arabic / بالعربي): https://abdallahhelal.com/ar/
-- Projects and case studies (problem, build, result for 12 projects): https://abdallahhelal.com/projects/ (Arabic: https://abdallahhelal.com/ar/projects/)
+- Projects and case studies (problem, build, result for 13 projects): https://abdallahhelal.com/projects/ (Arabic: https://abdallahhelal.com/ar/projects/)
 - YouTube (Arabic tutorials on n8n and AI agents): https://www.youtube.com/@AbdallahHelalAI
 - LinkedIn: https://www.linkedin.com/in/abdallah-hilal
 - TikTok: https://www.tiktok.com/@abdallah_helal_ai
@@ -46,6 +46,6 @@ Full case studies: https://abdallahhelal.com/projects/
 
 ## بالعربي
 
-عبدالله هلال مهندس أتمتة بالذكاء الاصطناعي وخبير n8n من مصر. بيبني للشركات أنظمة أتمتة وworkflows على n8n، ووكلاء ذكاء اصطناعي (AI Agents)، وشات بوت RAG، وأنظمة واتساب وخدمة عملاء مستضافة ذاتيًا. وبيشرح الأتمتة والذكاء الاصطناعي بالعربي على قناته على يوتيوب @AbdallahHelalAI. مصنّف رقم 39 في قائمة Favikon لأفضل 200 صانع محتوى في الذكاء الاصطناعي على مستوى العالم، ورقم 2 في أتمتة الذكاء الاصطناعي في مصر.
+عبدالله هلال مهندس أتمتة بالذكاء الاصطناعي وخبير n8n من مصر. بيبني للشركات أنظمة أتمتة وworkflows على n8n، ووكلاء ذكاء اصطناعي (AI Agents)، وشات بوت RAG، وأنظمة واتساب وخدمة عملاء مستضافة ذاتيًا. وبيشرح الأتمتة والذكاء الاصطناعي بالعربي على قناته على يوتيوب @AbdallahHelalAI. مصنّف رقم 39 في قائمة Favikon لأفضل 200 صانع محتوى في الذكاء الاصطناعي على مستوى العالم، ورقم 2 في أتمتة الذكاء الاصطناعي في الوطن العربي.
 
 الموقع بالعربي: https://abdallahhelal.com/ar/

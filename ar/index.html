@@ -67,7 +67,7 @@
       ],
       "award": [
         "المركز 39 ضمن قائمة Favikon لأفضل 200 صانع محتوى في الذكاء الاصطناعي عالميًا (لينكدإن، أتمتة الذكاء الاصطناعي)",
-        "المركز الثاني في أتمتة الذكاء الاصطناعي في مصر (Favikon)"
+        "المركز الثاني في أتمتة الذكاء الاصطناعي في الوطن العربي (Favikon)"
       ],
       "sameAs": [
         "https://abdallahhelal.com/",
@@ -84,7 +84,7 @@
       "url": "https://abdallahhelal.com/ar/",
       "name": "عبدالله هلال | مهندس أتمتة بالذكاء الاصطناعي وخبير n8n",
       "inLanguage": "ar",
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-02",
       "isPartOf": { "@id": "https://abdallahhelal.com/#website" },
       "mainEntity": { "@id": "https://abdallahhelal.com/#person" }
     },
@@ -105,248 +105,319 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
-<meta name="theme-color" content="#FF6F3C">
+<meta name="theme-color" content="#155263">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Caveat:wght@600;700&family=Marhey:wght@500;700&display=swap"></noscript>
-<link rel="stylesheet" href="/css/tokens.css?v=20261128d">
-<link rel="stylesheet" href="/css/styles.css?v=20261128d">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap"></noscript>
+<link rel="stylesheet" href="/css/styles.css?v=20261202i">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-
-
-<!-- ═══════════════════════ TopBar (floats into a pill on scroll) ═══════════ -->
+<a class="sr" href="#main">انتقل إلى المحتوى</a>
 <header class="topbar" id="topbar">
-  <div class="wrap topbar__inner">
-    <a href="#top" class="brand" aria-label="عبدالله هلال">
-      <img src="/assets/img/logo-mark.png" alt="">
-      <span class="brand__name">عبدالله&nbsp;هلال<span class="accent">.</span></span>
-    </a>
-    <nav class="nav" id="nav">
+  <div class="topbar__inner">
+    <a class="brand" href="/ar/"><img src="/assets/img/logo-mark.png" alt="" width="32" height="32"><b>عبدالله هلال<span class="dot">.</span></b></a>
+    <nav class="nav" aria-label="القائمة الرئيسية">
       <a href="/ar/projects/">المشاريع</a>
-      <a href="#teaching">التعليم</a>
-      <a href="#about">عني</a>
-      <a href="#contact">تواصل</a>
-      <a href="/" class="lang-switch" lang="en" hreflang="en">English</a>
+      <a href="/ar/#teaching">التعليم</a>
+      <a href="/ar/#about">عنّي</a>
+      <a href="/ar/#contact">تواصل</a>
     </nav>
-    <a href="#contact" class="btn btn--sm">تواصل معي</a>
-    <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false"><i data-lucide="menu"></i></button>
+    <span class="lang-seg" role="group" aria-label="اللغة" dir="ltr"><span aria-current="true">AR</span><a href="/" hreflang="en" lang="en">EN</a></span>
+    <a class="btn btn-primary topbar__cta" href="/ar/#contact">اعمل معي</a>
   </div>
 </header>
+<div class="topbar-spacer"></div>
+<nav class="thumb" aria-label="القائمة">
+  <a class="thumb-item" href="/ar/" aria-current="page"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#house"/></svg><span>الرئيسية</span></a>
+  <a class="thumb-item" href="/ar/projects/"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#briefcase"/></svg><span>المشاريع</span></a>
+  <a class="thumb-item" href="/ar/#teaching"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#graduation-cap"/></svg><span>التعليم</span></a>
+  <a class="thumb-item" href="/ar/#contact"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#envelope-simple"/></svg><span>تواصل</span></a>
+</nav>
 
-<main id="top">
+<main id="main">
 
-<!-- ═══════════════════════ Intro: who I am, in one sentence ═══════════════ -->
-<section class="hero intro">
-  <div class="wrap hero__grid">
-    <div>
-      <p class="intro__name anim anim-1">عبدالله هلال · <span lang="en" dir="ltr">Abdallah Helal</span></p>
-      <h1 class="intro__message anim anim-1">أبني أنظمة أتمتة بالذكاء الاصطناعي تعتمد عليها الشركات، وأعلّم المطوّرين العرب كيف يبنونها.</h1>
-      <p class="hero__sub anim anim-2">معظم عملي على n8n ووكلاء الذكاء الاصطناعي وRAG، مربوطة بواتساب وأنظمة CRM وERP لشركات في السعودية ومصر. بنيت أكثر من <bdi dir="ltr">150</bdi> سير عمل للعملاء، ومجموعة منها توفّر لعميل واحد أكثر من <bdi dir="ltr">3,000</bdi> دولار شهريًا. وبقية أسبوعي للتعليم: كورس أتمتة بالذكاء الاصطناعي صمّمته لمعهد تكنولوجيا المعلومات (ITI) ويُقدَّم للدارسين مجانًا، ودروس بالعربي على يوتيوب.</p>
-      <div class="hero__cta anim anim-3">
-        <a href="#contact" class="btn btn--accent">اعمل معي</a>
-        <a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" class="text-link">تعلّم معي على يوتيوب <i data-lucide="arrow-up-left"></i></a>
+<section class="hero">
+  <div class="wrap">
+    <div class="bento">
+      <div class="cell lg paper hero-main" style="--d:7">
+        <span class="tex-glow"></span><span class="tex-grid"></span>
+        <p class="eyebrow">مهندس أتمتة بالذكاء الاصطناعي</p>
+        <h1 class="t-display">أتمتة <span class="mark">ذكية</span> تعتمد عليها الشركات</h1>
+        <p class="lead">أبني لشركتك أنظمة ذكاء اصطناعي تنجز المهام المتكررة وحدها، وأعلّمك أن تبنيها بنفسك.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#contact">اعمل معي <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></a>
+          <a class="go" href="/ar/projects/">شاهد مشاريعي <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></a>
+        </div>
       </div>
-    </div>
-    <div class="hero__photo anim-photo">
-      <div class="photo-frame">
+      <figure class="portrait" style="--d:5">
         <img src="/assets/img/hero-portrait.jpg" alt="عبدالله هلال، مهندس أتمتة بالذكاء الاصطناعي" width="900" height="900" fetchpriority="high">
-      </div>
+        <figcaption><b>عبدالله هلال</b><span>مهندس أتمتة بالذكاء الاصطناعي</span></figcaption>
+      </figure>
     </div>
   </div>
+</section>
+
+<section class="section flush-top">
   <div class="wrap">
-    <ul class="proof-line anim anim-3">
-      <li><b>رقم <bdi dir="ltr">39</bdi></b> في قائمة Favikon لأفضل <bdi dir="ltr">200</bdi> صانع محتوى في الذكاء الاصطناعي عالميًا</li>
-      <li><b>رقم <bdi dir="ltr">2</bdi></b> في أتمتة الذكاء الاصطناعي في مصر</li>
-      <li><b>أكثر من <bdi dir="ltr">15,000</bdi></b> متابع على يوتيوب ولينكدإن</li>
+    <div class="sec-head"><div class="txt"><h2 class="t-h2">اختر ما يناسبك</h2></div></div>
+    <div class="bento rail paths-rail">
+      <a class="cell tint path-eq cell-link" href="#contact" style="--d:4">
+        <span class="path-icons"><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#flow-arrow"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#robot"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#chat-circle-dots"/></svg></span></span>
+        <h3>عندي شركة</h3>
+        <p>أتمتة المهام المتكررة، ووكلاء ذكاء اصطناعي، وشات بوت يرد على عملائك.</p>
+        <span class="go end">ابدأ مشروعك <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></span>
+      </a>
+      <a class="cell paper path-eq cell-link" href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" style="--d:4">
+        <span class="logos path-logos"><img src="/assets/logos/n8n.svg" alt=""><img src="/assets/logos/youtube.svg" alt=""><img src="/assets/logos/claude.svg" alt=""></span>
+        <h3>أتعلّم الأتمتة</h3>
+        <p>دروس مجانية بالعربي عن n8n ووكلاء الذكاء الاصطناعي.</p>
+        <span class="go ext end">ابدأ على يوتيوب <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left"/></svg></span>
+      </a>
+      <a class="cell paper path-eq cell-link" href="mailto:abdallah@abdallahhelal.com?subject=Training" style="--d:4">
+        <span class="path-icons"><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#chalkboard-teacher"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#certificate"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#microphone-stage"/></svg></span></span>
+        <h3>أمثّل مؤسسة</h3>
+        <p>كورسات وورش عمل وتدريب فرق على الأتمتة.</p>
+        <span class="go end">اعرف حلول التدريب <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Work: mirrors the top 3 on /ar/projects/ and the English page. Change them together. -->
+<section class="section paper" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="txt">
+        <p class="eyebrow">أعمال مختارة</p>
+        <h2 class="t-h1">أنظمة توفّر الوقت والمال</h2>
+        <p>ثلاثة من <span class="ltr">13</span> مشروعًا، لكل منها نتيجة بالأرقام.</p>
+      </div>
+      <a class="go" href="/ar/projects/">كل المشاريع <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></a>
+    </div>
+    <div class="bento rail">
+      <a class="cell cell-link tool-eq" href="/ar/projects/" style="--d:4">
+        <span class="tool-ico"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#magnifying-glass"/></svg></span>
+        <span class="tool-name">عمليات البيانات · رؤية بالذكاء الاصطناعي</span>
+        <h3>بيانات منظّمة من أكثر من <span class="ltr">200,000</span> صورة</h3>
+        <span class="tool-foot"><span class="tool-price">النتيجة · <b><span class="ltr">16,000</span> ساعة</b> إدخال يدوي أقل (تقدير)</span><span class="go">التفاصيل <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></span></span>
+      </a>
+      <a class="cell cell-link tool-eq" href="/ar/projects/" style="--d:4">
+        <span class="tool-ico"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#chat-circle-dots"/></svg></span>
+        <span class="tool-name">عقارات · السعودية</span>
+        <h3>تقييم العروض تلقائيًا وشات بوت يعمل <span class="ltr">24/7</span></h3>
+        <span class="tool-foot"><span class="tool-price">النتيجة · <b><span class="ltr">$3,000+</span></b> توفير كل شهر</span><span class="go">التفاصيل <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></span></span>
+      </a>
+      <a class="cell cell-link tool-eq" href="/ar/projects/" style="--d:4">
+        <span class="tool-ico"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#users-three"/></svg></span>
+        <span class="tool-name">موارد بشرية · توظيف</span>
+        <h3>فرز السير الذاتية وترتيب المرشحين بالذكاء الاصطناعي</h3>
+        <span class="tool-foot"><span class="tool-price">النتيجة · <b><span class="ltr">70%</span></b> وقت أقل في المراجعة</span><span class="go">التفاصيل <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap ref">
+    <div class="lead-col">
+      <p class="eyebrow">بالأرقام</p>
+      <p class="stat-big">150+</p>
+      <h2 class="t-h2"><span class="sr">150+ </span>سير عمل على n8n بنيتها لشركات في <span class="mark">السعودية ومصر</span></h2>
+      <p class="soft measure">مربوطة بواتساب وأنظمة CRM وERP، ومصمّمة لتتعامل مع الأخطاء وتطلب موافقتك قبل أي خطوة حساسة.</p>
+      <a class="go" href="/ar/projects/">شاهد المشاريع <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></a>
+    </div>
+    <ul class="cat-list">
+      <li><a class="cat-row" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener"><b>عضو في Helal Community</b><span class="logos"><img src="/assets/logos/n8n.svg" alt=""><img src="/assets/logos/claude.svg" alt=""></span><span class="n">750+</span></a></li>
+      <li><div class="cat-row"><b>متابع على يوتيوب ولينكدإن</b><span class="logos"><img src="/assets/logos/youtube.svg" alt=""><img src="/assets/logos/linkedin.svg" alt=""></span><span class="n">15K+</span></div></li>
+      <li><div class="cat-row"><b>جلسة تدريب لجهة حكومية</b><span class="logos"></span><span class="n">120</span></div></li>
+      <li><a class="cat-row" href="/ar/projects/"><b>مشروعًا موثّقًا بالنتائج</b><span class="logos"><img src="/assets/logos/n8n.svg" alt=""><img src="/assets/logos/python.svg" alt=""><img src="/assets/logos/supabase.svg" alt=""></span><span class="n">13</span></a></li>
     </ul>
   </div>
 </section>
 
-<!-- ═══════════════════════ Work ═══════════════════════ -->
-<!-- These rows mirror /ar/projects/ (top 3) and the other language. Change all of them together. -->
-<section class="section" id="work">
+<section class="section flush-top" id="recognition">
   <div class="wrap">
-    <div class="section__head reveal">
-      <h2 class="h2">أعمال مختارة</h2>
-      <p class="section__lead">ثلاثة من الأنظمة التي بنيتها، لكل منها المشكلة وما بنيته وما الذي تغيّر.</p>
-    </div>
-    <div class="case-list">
-    <article class="case-row reveal">
-      <header class="case-row__head">
-        <span class="eyebrow">عمليات البيانات · رؤية بالذكاء الاصطناعي</span>
-        <h3>بيانات منظّمة من أكثر من <bdi dir="ltr">200,000</bdi> صورة</h3>
-      </header>
-      <div class="case-row__grid">
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="search"></i>المشكلة</p>
-          <p>بيانات محبوسة داخل أكثر من <bdi dir="ltr">200,000</bdi> صورة، وكان يجب إدخالها يدويًا.</p>
-        </div>
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="wrench"></i>ما بنيته</p>
-          <p>خط أتمتة على n8n يمرّر كل صورة على نموذج رؤية بالذكاء الاصطناعي ويحفظ الحقول المستخرجة كبيانات منظّمة.</p>
-          <div class="tag-row"><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">رؤية بالذكاء الاصطناعي</span></div>
-        </div>
-        <div class="case-row__result">
-          <p class="case-row__label"><i data-lucide="trending-up"></i>النتيجة</p>
-          <div class="metric"><span class="metric__n" dir="ltr">16,000</span><span class="metric__u">ساعة</span><p class="metric__k">وفّرها النظام من إدخال البيانات يدويًا (تقدير)</p></div>
-        </div>
-      </div>
-    </article>
-    <article class="case-row reveal">
-      <header class="case-row__head">
-        <span class="eyebrow">عقارات · السعودية</span>
-        <h3>تقييم العروض وشات بوت <span style="white-space:nowrap">يعمل <bdi dir="ltr">24/7</bdi></span></h3>
-      </header>
-      <div class="case-row__grid">
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="search"></i>المشكلة</p>
-          <p>كل عرض من المشاريع والاستشاريين كان يُراجَع يدويًا مقابل معايير الشركة، وأسئلة العملاء كانت تنتظر من يرد عليها.</p>
-        </div>
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="wrench"></i>ما بنيته</p>
-          <p>سير عمل على n8n يقيّم كل عرض ويرتّبه حسب معايير محددة مسبقًا، وشات بوت يرد على العملاء على مدار الساعة، وربط لأنظمة خارجية عبر الـ API لتبقى البيانات في مكان واحد.</p>
-          <div class="tag-row"><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">شات بوت</span><span class="tag">APIs</span></div>
-        </div>
-        <div class="case-row__result">
-          <p class="case-row__label"><i data-lucide="trending-up"></i>النتيجة</p>
-          <div class="metric"><span class="metric__n" dir="ltr">$3,000+</span><span class="metric__u">شهريًا</span><p class="metric__k">توفير في تقييم العروض، وحوالي <bdi dir="ltr">1,000</bdi> دولار شهريًا إضافية من تكاليف الدعم</p></div>
-        </div>
-      </div>
-    </article>
-    <article class="case-row reveal">
-      <header class="case-row__head">
-        <span class="eyebrow">موارد بشرية · توظيف</span>
-        <h3>فرز السير الذاتية بالذكاء الاصطناعي</h3>
-      </header>
-      <div class="case-row__grid">
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="search"></i>المشكلة</p>
-          <p>فريق التوظيف كان يقرأ كل سيرة ذاتية يدويًا ليجد المناسب للوظيفة.</p>
-        </div>
-        <div class="case-row__col">
-          <p class="case-row__label"><i data-lucide="wrench"></i>ما بنيته</p>
-          <p>خط أتمتة بـ Python وn8n ونموذج لغوي يقرأ كل سيرة ذاتية، ويفلترها حسب متطلبات الوظيفة، ويرتّب المرشحين.</p>
-          <div class="tag-row"><span class="tag"><img src="/assets/logos/python.svg" alt="">Python</span><span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span><span class="tag">LLM</span></div>
-        </div>
-        <div class="case-row__result">
-          <p class="case-row__label"><i data-lucide="trending-up"></i>النتيجة</p>
-          <div class="metric"><span class="metric__n" dir="ltr">70%</span><p class="metric__k">وقت أقل في مراجعة السير الذاتية يدويًا</p></div>
-        </div>
-      </div>
-    </article>
-    </div>
-    <p class="work-more reveal"><a href="/ar/projects/" class="text-link">كل المشاريع (<bdi dir="ltr">12</bdi>) <i data-lucide="arrow-left"></i></a></p>
-  </div>
-</section>
-
-<!-- ═══════════════════════ Teaching ═══════════════════════ -->
-<section class="section section--alt" id="teaching">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <h2 class="h2">التعليم</h2>
-      <p class="section__lead">أعلّم ما أبنيه، بالعربي، ليستطيع عدد أكبر من الناس في المنطقة أن يبنوه.</p>
-    </div>
-    <ul class="teach-list reveal">
-      <li class="teach-item">
-        <h3>كورس أتمتة بالذكاء الاصطناعي لـ ITI</h3>
-        <p>معهد تكنولوجيا المعلومات، جهة التدريب التقني الحكومية في مصر، يقدّمه للدارسين مجانًا.</p>
-      </li>
-      <li class="teach-item">
-        <h3>برنامج تدريبي من <bdi dir="ltr">120</bdi> جلسة</h3>
-        <p>برنامج تدريب على الذكاء الاصطناعي قدّمته لجهة حكومية.</p>
-      </li>
-      <li class="teach-item">
-        <h3><a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener">يوتيوب · <bdi dir="ltr">@AbdallahHelalAI</bdi> <i data-lucide="arrow-up-left"></i></a></h3>
-        <p>دروس بالعربي عن n8n ووكلاء الذكاء الاصطناعي وأتمتة واتساب.</p>
-      </li>
-      <li class="teach-item">
-        <h3><a href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">Helal Community <i data-lucide="arrow-up-left"></i></a></h3>
-        <p>كورس n8n مجاني بنظام النقاط والمستويات، ومنصة المجتمع التي بنيتها لتشغيله.</p>
-      </li>
-      <li class="teach-item">
-        <h3>محاضرات وورش عمل</h3>
-        <p>منها فعالية رسمية لـ n8n وقمة تقنية في القاهرة.</p>
-      </li>
-    </ul>
-    <div class="photo-row reveal">
-      <figure class="photo-frame"><img src="/assets/img/community-group.jpg" alt="عبدالله مع الحضور في فعالية رسمية لـ n8n" loading="lazy" decoding="async"><figcaption class="photo-frame__cap">فعالية n8n الرسمية</figcaption></figure>
-      <figure class="photo-frame photo-frame--r"><img src="/assets/img/summit.jpg" alt="عبدالله في قمة تقنية بالقاهرة" loading="lazy" decoding="async"><figcaption class="photo-frame__cap">قمة تقنية، القاهرة</figcaption></figure>
-      <figure class="photo-frame"><img src="/assets/img/favikon.jpg" alt="بطاقة تصنيف Favikon لعبدالله: رقم 39 بين أفضل 200 صانع محتوى في الذكاء الاصطناعي" loading="lazy" decoding="async"><figcaption class="photo-frame__cap">ضمن أفضل 200 عالميًا</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════ About ═══════════════════════ -->
-<section class="section" id="about">
-  <div class="wrap">
-    <div class="about__grid">
-      <div class="about__body reveal">
-        <h2 class="h2">عني</h2>
-        <p>أنا مهندس أتمتة بالذكاء الاصطناعي من مصر، ودرست علوم الحاسب في أكاديمية الشروق.</p>
-        <p>معظم ما أبنيه يقع بين نموذج لغوي والأنظمة التي تعمل عليها الشركة أصلًا: واتساب، أو CRM، أو ERP، أو نظام دعم. والجزء الذي أهتم به أكثر هو ما يحدث عندما يفشل شيء: إعادة المحاولة، ومعالجة الأخطاء، وشخص يوافق على الخطوات الحساسة قبل تنفيذها.</p>
-        <p>أعمل عن بُعد مع شركات في السعودية ومصر، وأعلّم نفس العمل بالعربي على يوتيوب وفي Helal Community.</p>
-        <p class="about__tools">الأدوات التي أعمل بها: n8n وPython وFastAPI وNext.js وSupabase وChatwoot وWhatsApp Business API وClaude وOpenAI.</p>
-        <ul class="creds">
-          <li class="cred"><i data-lucide="check"></i> بكالوريوس علوم الحاسب، أكاديمية الشروق</li>
-          <li class="cred"><i data-lucide="check"></i> Machine Learning Specialization من Stanford وDeepLearning.AI</li>
-          <li class="cred"><i data-lucide="check"></i> برنامج علوم البيانات من ALX</li>
-          <li class="cred"><i data-lucide="check"></i> Associate Data Scientist من DataCamp</li>
+    <div class="bento">
+      <figure class="award" style="--d:5"><img src="/assets/img/favikon-card.webp" alt="بطاقة تصنيف Favikon لعبدالله هلال: رقم 39 ضمن أفضل 200 صانع محتوى في أتمتة الذكاء الاصطناعي عالميًا" width="1228" height="1536" loading="lazy" decoding="async"></figure>
+      <div class="cell lg paper award-body" style="--d:7">
+        <p class="eyebrow">Favikon · يوليو <span class="ltr">2026</span></p>
+        <h2 class="t-h2">ضمن أفضل <span class="ltr">200</span> صانع محتوى في <span class="mark">أتمتة الذكاء الاصطناعي</span> عالميًا</h2>
+        <p>تصنيف Favikon لصنّاع المحتوى على لينكدإن.</p>
+        <ul class="cat-list">
+          <li><div class="cat-row two"><b>عالميًا، أتمتة الذكاء الاصطناعي على لينكدإن</b><span class="n">#39</span></div></li>
+          <li><div class="cat-row two"><b>أتمتة الذكاء الاصطناعي في الوطن العربي</b><span class="n">#2</span></div></li>
+          <li><div class="cat-row two"><b>صنّاع المحتوى على لينكدإن في مصر</b><span class="n">#356</span></div></li>
+          <li><div class="cat-row two"><b>تقييم Favikon</b><span class="n">80.7</span></div></li>
         </ul>
       </div>
-      <div class="about__photo reveal">
-        <figure class="photo-frame photo-frame--r">
-          <img src="/assets/img/speaking.jpg" alt="عبدالله هلال يتحدث عن أتمتة الذكاء الاصطناعي في فعالية" width="1200" height="2132" loading="lazy" decoding="async">
-          <figcaption class="photo-frame__cap">على المسرح، أتحدث عن الأتمتة</figcaption>
-        </figure>
-      </div>
+      <figure class="rank-shot" style="--d:12"><img src="/assets/img/favikon-rank.webp" alt="قائمة Favikon لأفضل 200 مؤثر في أتمتة الذكاء الاصطناعي: عبدالله هلال في المركز الثاني" width="2000" height="472" loading="lazy" decoding="async"><figcaption>من قائمة Favikon لأفضل <span class="ltr">200</span> مؤثر في أتمتة الذكاء الاصطناعي</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════ Contact ═══════════════════════ -->
-<section class="section section--alt" id="contact">
+<section class="section paper" id="teaching">
   <div class="wrap">
-    <div class="contact-block reveal">
-      <h2 class="h2">اعمل معي</h2>
-      <p class="section__lead">اكتب لي ما يفعله فريقك يدويًا. إذا كان سير عمل آلي يستطيع القيام به، سأشرح لك كيف سأبنيه.</p>
-      <a class="contact-email" href="mailto:abdallah@abdallahhelal.com" dir="ltr">abdallah@abdallahhelal.com</a>
-      <ul class="link-list">
-        <li><a href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener"><img src="/assets/logos/upwork.svg" alt="">Upwork</a></li>
-        <li><a href="https://www.linkedin.com/in/abdallah-hilal" target="_blank" rel="noopener"><img src="/assets/logos/linkedin.svg" alt="">لينكدإن</a></li>
-        <li><a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener"><img src="/assets/logos/youtube.svg" alt="">يوتيوب</a></li>
-        <li><a href="https://www.tiktok.com/@abdallah_helal_ai" target="_blank" rel="noopener"><img src="/assets/logos/tiktok.svg" alt="">تيك توك</a></li>
-        <li><a href="https://t.me/HelalCommunity" target="_blank" rel="noopener"><img src="/assets/logos/telegram.svg" alt="">تيليجرام</a></li>
-      </ul>
+    <div class="sec-head">
+      <div class="txt">
+        <p class="eyebrow">التعليم</p>
+        <h2 class="t-h1">أعلّم ما أبنيه، بالعربي</h2>
+      </div>
+      <a class="go ext" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">ادخل المنصة <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left"/></svg></a>
+    </div>
+    <div class="bento">
+      <div class="cell lg tint community-card" style="--d:5">
+        <span class="path-icons"><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#users-three"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#trophy"/></svg></span><span class="ibox"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#play-circle"/></svg></span></span>
+        <h3>Helal Community</h3>
+        <p>كورس n8n مجاني بالعربي، على منصة بنيتها بنفسي بـ Claude Code في أقل من شهر.</p>
+        <ul class="checks">
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>فيديوهات وكويز بعد كل درس</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Tasks تطبّقها وأصححها بنفسي</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>نقاط وترتيب وجوائز كل شهر</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>لايف أسبوعي داخل المجتمع</li>
+        </ul>
+        <div class="mini-stats">
+          <div><b class="ltr">+750</b><span>عضو</span></div>
+          <div><b class="ltr">+100</b><span>سلّموا Tasks</span></div>
+          <div><b class="ltr">4</b><span>شهادات n8n مجانية</span></div>
+        </div>
+        <a class="btn btn-primary btn-lg ext end" href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">انضم مجانًا <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left"/></svg></a>
+      </div>
+      <figure class="illus" style="--d:7"><img src="/assets/img/community/platform.svg" alt="رسم توضيحي لمنصة Helal Community: دروس فيديو، وقائمة دروس، ونقاط، وترتيب الأعضاء" width="960" height="600" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="bento rail teach-rail">
+      <a class="cell cell-link post" href="https://community.abdallahhelal.com/course" target="_blank" rel="noopener" style="--d:4">
+        <span class="cover"><img src="/assets/img/community/course-cover.svg" alt="رسم توضيحي لكورس n8n: سير عمل من البداية حتى وكيل ذكاء اصطناعي" width="800" height="450" loading="lazy" decoding="async"></span>
+        <span class="meta"><span class="badge">الكورس</span></span>
+        <h3>كورس n8n مجاني بالعربي، من الصفر لحد أول AI Agent</h3>
+        <span class="go ext end">ابدأ الكورس <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left"/></svg></span>
+      </a>
+      <a class="cell cell-link post" href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" style="--d:4">
+        <span class="cover gcover is-purple"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#youtube-logo"/></svg></span>
+        <span class="meta"><span class="badge">يوتيوب</span></span>
+        <h3>دروس بالعربي عن n8n ووكلاء الذكاء الاصطناعي وأتمتة واتساب</h3>
+        <span class="go ext end">شاهد الدروس <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left"/></svg></span>
+      </a>
+      <a class="cell cell-link post" href="#contact" style="--d:4">
+        <span class="cover"><img src="/assets/img/summit.jpg" alt="عبدالله في قمة تقنية بالقاهرة" loading="lazy" decoding="async"></span>
+        <span class="meta"><span class="badge">محاضرات وكورسات</span></span>
+        <h3>كورس أتمتة لـ ITI، وفعالية رسمية لـ n8n، وقمة تقنية في القاهرة</h3>
+        <span class="go end">اطلب محاضرة <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></span>
+      </a>
+    </div>
+    <a class="cell cell-link tint podcast" href="https://www.linkedin.com/in/abdallah-hilal/" target="_blank" rel="noopener">
+      <span class="cover gcover is-purple"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#microphone-stage"/></svg></span>
+      <div class="podcast-txt">
+        <span class="meta"><span class="badge">بودكاست · قريبًا</span></span>
+        <h3>Heal Cast</h3>
+        <p>أستضيف مهندسين أنجزوا أشياء صعبة، ونتحدث عن رحلتهم وأسرار وصولهم. الحلقة الأولى مع م. كريم نبيل: كيف وصل لمستوى قوي في مسيرته، وبدايته من ريف بسيط.</p>
+        <span class="go ext end">أرسل سؤالك للحلقة <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-up-left"/></svg></span>
+      </div>
+    </a>
+  </div>
+  <div class="marquee" role="region" aria-label="صور من الفعاليات"><div class="marquee__track">
+        <figure class="mq-item"><img src="/assets/img/community-group.jpg" alt="عبدالله مع الحضور في فعالية رسمية لـ n8n" loading="lazy" decoding="async"><figcaption>فعالية n8n الرسمية</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/speaking.jpg" alt="عبدالله يقدّم محاضرة عن أتمتة الذكاء الاصطناعي" loading="lazy" decoding="async"><figcaption>محاضرة عن الأتمتة</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/summit.jpg" alt="عبدالله في قمة تقنية بالقاهرة" loading="lazy" decoding="async"><figcaption>قمة تقنية، القاهرة</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/portrait-suit.jpg" alt="صورة لعبدالله هلال" loading="lazy" decoding="async"><figcaption>عبدالله هلال</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/community-group.jpg" alt="عبدالله مع الحضور في فعالية رسمية لـ n8n" loading="lazy" decoding="async"><figcaption>فعالية n8n الرسمية</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/speaking.jpg" alt="عبدالله يقدّم محاضرة عن أتمتة الذكاء الاصطناعي" loading="lazy" decoding="async"><figcaption>محاضرة عن الأتمتة</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/summit.jpg" alt="عبدالله في قمة تقنية بالقاهرة" loading="lazy" decoding="async"><figcaption>قمة تقنية، القاهرة</figcaption></figure>
+        <figure class="mq-item"><img src="/assets/img/portrait-suit.jpg" alt="صورة لعبدالله هلال" loading="lazy" decoding="async"><figcaption>عبدالله هلال</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/community-group.jpg" alt="" loading="lazy" decoding="async"><figcaption>فعالية n8n الرسمية</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/speaking.jpg" alt="" loading="lazy" decoding="async"><figcaption>محاضرة عن الأتمتة</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/summit.jpg" alt="" loading="lazy" decoding="async"><figcaption>قمة تقنية، القاهرة</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/portrait-suit.jpg" alt="" loading="lazy" decoding="async"><figcaption>عبدالله هلال</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/community-group.jpg" alt="" loading="lazy" decoding="async"><figcaption>فعالية n8n الرسمية</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/speaking.jpg" alt="" loading="lazy" decoding="async"><figcaption>محاضرة عن الأتمتة</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/summit.jpg" alt="" loading="lazy" decoding="async"><figcaption>قمة تقنية، القاهرة</figcaption></figure>
+        <figure class="mq-item" aria-hidden="true"><img src="/assets/img/portrait-suit.jpg" alt="" loading="lazy" decoding="async"><figcaption>عبدالله هلال</figcaption></figure>
+      </div></div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="bento">
+      <div class="cell lg paper about-body" style="--d:7">
+        <p class="eyebrow">عنّي</p>
+        <h2 class="t-h2">مهندس أتمتة من مصر</h2>
+        <p>أربط الذكاء الاصطناعي بالأدوات التي تستخدمها شركتك، وأبنيه ليتعامل مع الأخطاء بأمان.</p>
+        <p class="sub">الأدوات التي أستخدمها</p>
+        <div class="tags" dir="ltr">
+          <span class="tag"><img src="/assets/logos/n8n.svg" alt="">n8n</span>
+          <span class="tag"><img src="/assets/logos/python.svg" alt="">Python</span>
+          <span class="tag"><img src="/assets/logos/supabase.svg" alt="">Supabase</span>
+          <span class="tag"><img src="/assets/logos/chatwoot.svg" alt="">Chatwoot</span>
+          <span class="tag"><img src="/assets/logos/whatsapp.svg" alt="">WhatsApp API</span>
+          <span class="tag"><img src="/assets/logos/claude.svg" alt="">Claude</span>
+          <span class="tag"><img src="/assets/logos/openai.svg" alt="">OpenAI</span>
+        </div>
+        <p class="sub">الدراسة والشهادات</p>
+        <ul class="checks">
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>بكالوريوس علوم الحاسب، أكاديمية الشروق</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Machine Learning من Stanford</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>برنامج علوم البيانات من ALX</li>
+          <li><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#check-circle"/></svg>Associate Data Scientist من DataCamp</li>
+        </ul>
+      </div>
+      <figure class="portrait" style="--d:5">
+        <img src="/assets/img/speaking.jpg" alt="عبدالله هلال يتحدث عن أتمتة الذكاء الاصطناعي في فعالية" width="1200" height="2132" loading="lazy" decoding="async">
+        <figcaption><b>على المسرح</b><span>أتحدث عن الأتمتة</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section flush-top" id="contact">
+  <div class="wrap">
+    <div class="cta on-dark">
+      <span class="tex-glow"></span><span class="tex-grid"></span>
+      <div class="txt">
+        <h2 class="t-h1">ابدأ مشروعك الآن</h2>
+        <p>أرسل لي المهمة التي تستهلك وقت فريقك، وسأرد عليك بخطة لأتمتتها.</p>
+      </div>
+      <div class="acts">
+        <a class="btn btn-on-dark btn-lg" href="mailto:abdallah@abdallahhelal.com">راسلني <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></a>
+        <a class="btn btn-ghost-dark btn-lg" href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener">وظّفني على Upwork</a>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- ═══════════════════════ Footer ═══════════════════════ -->
-<footer class="footer">
-  <div class="wrap footer__inner">
-    <div>
-      <a href="#top" class="brand" aria-label="عبدالله هلال"><img src="/assets/img/logo-white.png" alt="عبدالله هلال" style="height:40px"></a>
-      <p>مهندس أتمتة بالذكاء الاصطناعي. أبني workflows على n8n وشات بوت RAG وأنظمة مستضافة ذاتيًا، وأشرح طريقة بنائها.</p>
-      <p><a href="/" class="footer__lang" lang="en" hreflang="en">English version</a></p>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-band">
+      <a class="brand" href="/ar/"><img src="/assets/img/logo-mark.png" alt="" width="56" height="56"><b>عبدالله هلال</b></a>
+      <div class="foot-band-acts">
+        <a class="go" href="mailto:abdallah@abdallahhelal.com">تواصل معي <svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#arrow-left"/></svg></a>
+        <a class="btn btn-primary" href="/ar/#contact">اعمل معي</a>
+      </div>
     </div>
-    <div class="footer__social">
-      <a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" aria-label="YouTube"><img src="/assets/logos/youtube.svg" alt="YouTube"></a>
-      <a href="https://www.linkedin.com/in/abdallah-hilal" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="/assets/logos/linkedin.svg" alt="LinkedIn"></a>
-      <a href="https://www.tiktok.com/@abdallah_helal_ai" target="_blank" rel="noopener" aria-label="TikTok"><img src="/assets/logos/tiktok.svg" alt="TikTok"></a>
-      <a href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener" aria-label="Upwork"><img src="/assets/logos/upwork.svg" alt="Upwork"></a>
+    <nav class="foot-lines" aria-label="روابط">
+      <ul>
+        <li><a href="/ar/projects/">المشاريع</a></li>
+        <li><a href="/ar/#teaching">التعليم</a></li>
+        <li><a href="/ar/#about">عنّي</a></li>
+        <li><a href="https://community.abdallahhelal.com/" target="_blank" rel="noopener">Helal Community</a></li>
+        <li><a href="https://www.upwork.com/freelancers/abdallahhelal" target="_blank" rel="noopener">Upwork</a></li>
+      </ul>
+    </nav>
+    <div class="social foot-soc" role="group" aria-label="حساباتي">
+      <a href="https://www.youtube.com/@AbdallahHelalAI" target="_blank" rel="noopener" aria-label="يوتيوب"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#youtube-logo"/></svg></a>
+      <a href="https://www.linkedin.com/in/abdallah-hilal" target="_blank" rel="noopener" aria-label="لينكدإن"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#linkedin-logo"/></svg></a>
+      <a href="https://www.tiktok.com/@abdallah_helal_ai" target="_blank" rel="noopener" aria-label="تيك توك"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#tiktok-logo"/></svg></a>
+      <a href="https://t.me/HelalCommunity" target="_blank" rel="noopener" aria-label="تيليجرام"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#telegram-logo"/></svg></a>
+      <a href="https://github.com/Abdallah-hilal" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ph" aria-hidden="true"><use href="/assets/icons.svg#github-logo"/></svg></a>
     </div>
-  </div>
-  <div class="wrap" style="margin-top:var(--space-6)">
-    <small>© <span id="year">2026</span> عبدالله هلال</small>
+    <div class="foot-base">
+      <p>© <span class="ltr" id="year">2026</span> عبدالله هلال. جميع الحقوق محفوظة.</p>
+      <ul><li><a href="/" lang="en" hreflang="en">English version</a></li></ul>
+    </div>
   </div>
 </footer>
-
-<script src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.js"></script>
-<script src="/js/main.js?v=20261128d"></script>
+<script src="/js/main.js?v=20261202i"></script>
 </body>
 </html>
