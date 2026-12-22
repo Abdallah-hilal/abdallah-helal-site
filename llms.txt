@@ -16,7 +16,7 @@ Name spellings people use: Abdallah Helal, Abdullah Helal, Abdallah Hilal, عب�
 
 ## Teaching
 
-- Helal Community (https://community.abdallahhelal.com): a free Arabic course on n8n and AI automation, on a platform he built himself with Claude Code in under a month. Video lessons, quizzes, hands-on tasks he reviews himself, points, a leaderboard, monthly prizes and weekly live sessions; 750+ members and 100+ people have submitted tasks. The course also prepares learners for n8n's four free official certificates.
+- Helal Community (https://community.abdallahhelal.com): a free Arabic course on n8n and AI automation, on a platform he built himself with Claude Code in under a month. Video lessons, quizzes, hands-on tasks he reviews himself, points, a leaderboard, monthly prizes and weekly live sessions; 1,400+ members and 100+ people have submitted tasks. The course also prepares learners for n8n's four free official certificates.
 - YouTube (@AbdallahHelalAI): Arabic tutorials on n8n, AI agents and WhatsApp automation.
 - DEPI (Digital Egypt Pioneers Initiative): he prepared the course material for a 120-hour training.
 - Heal Cast (coming soon): a podcast where he hosts engineers who built hard things; the first episode is with Kariim Nabiil.
@@ -54,6 +54,6 @@ Full case studies: https://abdallahhelal.com/projects/
 
 ## بالعربي
 
-عبدالله هلال مهندس أتمتة بالذكاء الاصطناعي وخبير n8n من مصر. بيبني للشركات أنظمة أتمتة وworkflows على n8n، ووكلاء ذكاء اصطناعي (AI Agents)، وشات بوت RAG، وأنظمة واتساب وخدمة عملاء مستضافة ذاتيًا. وبيشرح الأتمتة والذكاء الاصطناعي بالعربي على قناته على يوتيوب @AbdallahHelalAI. مصنّف رقم 39 في قائمة Favikon لأفضل 200 صانع محتوى في الذكاء الاصطناعي على مستوى العالم، ورقم 2 في أتمتة الذكاء الاصطناعي في الوطن العربي. وبيقدّم كورس n8n مجاني بالعربي على منصة Helal Community اللي بناها بنفسه، وعليها أكتر من 750 عضو.
+عبدالله هلال مهندس أتمتة بالذكاء الاصطناعي وخبير n8n من مصر. بيبني للشركات أنظمة أتمتة وworkflows على n8n، ووكلاء ذكاء اصطناعي (AI Agents)، وشات بوت RAG، وأنظمة واتساب وخدمة عملاء مستضافة ذاتيًا. وبيشرح الأتمتة والذكاء الاصطناعي بالعربي على قناته على يوتيوب @AbdallahHelalAI. مصنّف رقم 39 في قائمة Favikon لأفضل 200 صانع محتوى في الذكاء الاصطناعي على مستوى العالم، ورقم 2 في أتمتة الذكاء الاصطناعي في الوطن العربي. وبيقدّم كورس n8n مجاني بالعربي على منصة Helal Community اللي بناها بنفسه، وعليها أكتر من 1,400 عضو.
 
 الموقع بالعربي: https://abdallahhelal.com/ar/
